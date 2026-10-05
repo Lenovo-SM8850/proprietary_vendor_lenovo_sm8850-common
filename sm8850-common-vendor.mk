@@ -645,6 +645,7 @@ PRODUCT_PACKAGES += \
     libmmrtpencoder_vendor \
     libmpbase \
     libnspextensioncopyservice \
+    libnspextensionfrcservice \
     libnspextensiongenericqnnservice \
     libnspframework \
     libois_channel_stub \
@@ -793,6 +794,7 @@ PRODUCT_PACKAGES += \
     libDLDPP_skel \
     libHexlpQnnHtp \
     libHexlpQnnSystem \
+    libVppFrcQnnHtp \
     libapn_dsp_skel \
     libbitml_nsp_81na_skel \
     libbitml_nsp_skel \
