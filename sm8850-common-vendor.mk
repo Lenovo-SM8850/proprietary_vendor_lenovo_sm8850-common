@@ -1136,6 +1136,8 @@ PRODUCT_PACKAGES += \
     libhdr_backlight_adapter \
     libhdr_stub \
     libhdr_tm \
+    libhdrdynamic \
+    libhdrdynamicootf \
     libhwfenceclient \
     libhwlispcffdump \
     libiccprofile \
@@ -1392,6 +1394,7 @@ PRODUCT_PACKAGES += \
     libsuidlookup \
     libsv \
     libsv_common \
+    libsvswcpu \
     libswregistrationalgo \
     libsynergy_loc_api \
     libsynx \
@@ -1401,6 +1404,7 @@ PRODUCT_PACKAGES += \
     libtensorflowlite_c_qcom \
     libtestutils \
     libtfestriping \
+    libtflite_fd \
     libthermalclient \
     libthreadutils \
     libtime_genoff \
@@ -1598,6 +1602,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.latencyaidlservice-V1-ndk \
     vendor.qti.memory.pasrmanager-V1-ndk \
     vendor.qti.qccsyshal_aidl-V1-ndk \
+    vendor.qti.qccvndhal_aidl-V2-ndk \
     vendor.qti.qccvndhal_aidl-halimpl \
     vendor.qti.qesdhal-impl \
     vendor.qti.qesdhal@1.0 \
