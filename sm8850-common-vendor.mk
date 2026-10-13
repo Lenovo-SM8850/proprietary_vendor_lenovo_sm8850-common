@@ -124,7 +124,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/gnss_antenna_info.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss_antenna_info.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/gpfspath_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gpfspath_oem_config.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.biometrics.face@4.0-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face@4.0-service.face.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@aidl-service-qti.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.gatekeeper-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.gatekeeper-service-qti.rc \
@@ -455,7 +454,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/8_strobe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/8_strobe.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/Ding_RTP_23.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/Ding_RTP_23.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/arcface_ta.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b02 \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw22xxx_cfg_led_off.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw22xxx_cfg_led_off.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw22xxx_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw22xxx_fw.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/factory_all_on_blue.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/factory_all_on_blue.bin \
@@ -574,9 +572,6 @@ PRODUCT_PACKAGES += \
     libadsprpc \
     libaidenoiser \
     libar-pal \
-    libarcsoft_face_biometric \
-    libarcsoft_face_mink \
-    libarcsoft_faceid \
     libarcsoft_qnnhtp \
     libarcsoft_video_superportrait \
     libarmemlog \
@@ -584,7 +579,6 @@ PRODUCT_PACKAGES += \
     libaudioserviceexampleimpl \
     libbacklight-calib \
     libbatching \
-    libbiometricsface_ca.arcsoft \
     libbitmlengine \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
@@ -634,7 +628,6 @@ PRODUCT_PACKAGES += \
     libdsd2pcm \
     libdsutils \
     libengineplugin \
-    libfaceid_ca_proxy.arcsoft \
     libfastcvdsp_stub \
     libfastcvopt \
     libfeutils \
@@ -1095,8 +1088,6 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_BOOT_JARS += \
     WfdCommon
-
-PRODUCT_PACKAGES += face-lenovo.xml
 
 ifneq ($(TARGET_IS_TABLET),true)
 
