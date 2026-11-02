@@ -839,6 +839,7 @@ PRODUCT_PACKAGES += \
     libqccdme \
     libqccfileservice \
     libqti-perfd-client_system \
+    libtrigger-handler \
     libwfdavenhancements \
     libwfdclient \
     libwfdcommonutils \
@@ -865,6 +866,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccsyshal_aidl-V1-ndk-system \
     vendor.qti.qccsyshal_aidl-halimpl \
     vendor.qti.qccvndhal_aidl-V1-ndk \
+    vendor.qti.snapdragonServices-V2-ndk-system \
     com.google.android.widevine-13130248 \
     CACertService \
     QCC \
