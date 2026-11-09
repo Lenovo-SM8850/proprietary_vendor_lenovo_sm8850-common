@@ -79,6 +79,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/outconvfiltcoeffcq2x2.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq2x2.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/outconvfiltcoeffcq4x4.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq4x4.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/outconvfiltcoeffqpd4x4.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffqpd4x4.bin \
+    vendor/lenovo/sm8850-common/proprietary/system/etc/gpp_app_list:$(TARGET_COPY_OUT_SYSTEM)/etc/gpp_app_list \
+    vendor/lenovo/sm8850-common/proprietary/system/etc/init/gppservice.rc:$(TARGET_COPY_OUT_SYSTEM)/etc/init/gppservice.rc \
+    vendor/lenovo/sm8850-common/proprietary/system/etc/seccomp_policy/gppservice.policy:$(TARGET_COPY_OUT_SYSTEM)/etc/seccomp_policy/gppservice.policy \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/loc_sys_service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/loc_sys_service.rc \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/vendor.qti.qccsyshal_aidl-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.qti.qccsyshal_aidl-service.rc \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/wfdservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/wfdservice.rc \
@@ -594,7 +597,13 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libdolbyeffect \
     libdolbyui-system \
+    libgppextension \
+    libgpphexlpsession \
+    libgpppreprocessing \
+    libgpptxr \
+    libgppvppgfrcplussession \
     vendor.qti.gnss-V8-cpp \
+    vendor.qti.hardware.hexlp-V3-ndk \
     vendor.qti.hardware.perf2-V1-ndk-system \
     c2.dolby.client \
     c2.dolby.store \
@@ -1149,6 +1158,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qccsyshal@1.1 \
     vendor.qti.hardware.qccsyshal@1.2 \
     vendor.qti.hardware.qccvndhal@1.0 \
+    vendor.qti.hardware.vpp-V1-ndk-system \
     vendor.qti.hardware.wifidisplaysession@1.0 \
     vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk \
     vendor.qti.qccsyshal_aidl-V1-ndk-system \
@@ -1217,6 +1227,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.qspmhal-service.xml \
     vendor.qti.syshealthmon-service.xml \
     vendor.qti.qccsyshal_aidl-service.xml \
+    gppservice \
     coresight_reset_source_sink \
     dlsc \
     dspservice \
