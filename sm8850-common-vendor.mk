@@ -1873,7 +1873,9 @@ PRODUCT_PACKAGES += face-lenovo.xml
 ifneq ($(TARGET_IS_TABLET),true)
 
 PRODUCT_COPY_FILES += \
+    vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/imsvtdaemon.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/imsvtdaemon.rc \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
+    vendor/lenovo/sm8850-common/proprietary/system_ext/etc/seccomp_policy/imsvtdaemon.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/imsvtdaemon.policy \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/audio/sku_alor/audio_effects_config_stub.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/audio_effects_config_stub.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
@@ -1944,6 +1946,7 @@ PRODUCT_PACKAGES += \
     libdiag_system \
     libimsmedia_jni \
     vendor.qti.ImsRtpService-V2-ndk-system \
+    vendor.qti.ImsVtService-ndk \
     vendor.qti.diaghal@1.0-system \
     vendor.qti.imsrtpservice@3.0-system \
     vendor.qti.imsrtpservice@3.1-system \
@@ -1955,6 +1958,7 @@ PRODUCT_PACKAGES += \
     dpm-saidl.xml \
     imsdcservice-saidl.xml \
     mwqem-saidl.xml \
-    vendor.qti.ims.factoryaidlservice.xml
+    vendor.qti.ims.factoryaidlservice.xml \
+    imsvtdaemon
 
 endif
