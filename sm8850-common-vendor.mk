@@ -1800,7 +1800,6 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-alor \
     init.kernel.post_boot-canoe \
     init.qcom.class_core \
-    init.qti.kernel \
     init.qti.keymaster \
     init.qti.write \
     ipacm-diag \
