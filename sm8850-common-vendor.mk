@@ -1797,7 +1797,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
     init.class_main \
-    init.kernel.post_boot-alor \
     init.kernel.post_boot-canoe \
     init.qcom.class_core \
     init.qti.keymaster \
