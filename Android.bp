@@ -15802,31 +15802,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.lenovo.hardware.touchscreen-V5-ndk",
-    owner: "lenovo",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.lenovo.hardware.touchscreen-V5-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.lenovo.hardware.ufs-V1-ndk",
     owner: "lenovo",
     strip: {
@@ -21135,15 +21110,6 @@ prebuilt_etc_xml {
     name: "vendor.dolby.media.c2-service-vision.xml",
     owner: "lenovo",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.dolby.media.c2-service-vision.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
-    name: "vendor.lenovo.hardware.touchscreen-service.xml",
-    owner: "lenovo",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.lenovo.hardware.touchscreen-service.xml",
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     soc_specific: true,
