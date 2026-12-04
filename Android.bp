@@ -22774,14 +22774,6 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qcom.sdio",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.sdio.sh",
-    filename: "init.qcom.sdio.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qti.kernel",
     owner: "lenovo",
     src: "proprietary/vendor/bin/init.qti.kernel.sh",
