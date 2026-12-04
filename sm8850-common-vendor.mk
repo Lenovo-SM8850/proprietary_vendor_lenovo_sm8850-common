@@ -1796,11 +1796,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
-    init.class_main \
-    init.kernel.post_boot-canoe \
-    init.qcom.class_core \
-    init.qti.keymaster \
-    init.qti.write \
     ipacm-diag \
     ipp_key_gen \
     irsc_util \

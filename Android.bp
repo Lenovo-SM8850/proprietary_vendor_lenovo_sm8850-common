@@ -22741,46 +22741,6 @@ cc_prebuilt_binary {
     soc_specific: true,
 }
 
-sh_binary {
-    name: "init.class_main",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.class_main.sh",
-    filename: "init.class_main.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.kernel.post_boot-canoe",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.kernel.post_boot-canoe.sh",
-    filename: "init.kernel.post_boot-canoe.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qcom.class_core",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.class_core.sh",
-    filename: "init.qcom.class_core.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.keymaster",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.keymaster.sh",
-    filename: "init.qti.keymaster.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.write",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.write.sh",
-    filename: "init.qti.write.sh",
-    soc_specific: true,
-}
-
 cc_prebuilt_binary {
     name: "ipacm-diag",
     owner: "lenovo",
