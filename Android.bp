@@ -22774,50 +22774,10 @@ sh_binary {
 }
 
 sh_binary {
-    name: "init.qcom.coex",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.coex.sh",
-    filename: "init.qcom.coex.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qcom.efs.sync",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.efs.sync.sh",
-    filename: "init.qcom.efs.sync.sh",
-    soc_specific: true,
-}
-
-sh_binary {
     name: "init.qcom.sdio",
     owner: "lenovo",
     src: "proprietary/vendor/bin/init.qcom.sdio.sh",
     filename: "init.qcom.sdio.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qcom.sensors",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qcom.sensors.sh",
-    filename: "init.qcom.sensors.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.debug-alor",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.kernel.debug-alor.sh",
-    filename: "init.qti.kernel.debug-alor.sh",
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "init.qti.kernel.early_debug-canoe",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/init.qti.kernel.early_debug-canoe.sh",
-    filename: "init.qti.kernel.early_debug-canoe.sh",
     soc_specific: true,
 }
 
@@ -23202,14 +23162,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-sh_binary {
-    name: "qca6234-service",
-    owner: "lenovo",
-    src: "proprietary/vendor/bin/qca6234-service.sh",
-    filename: "qca6234-service.sh",
     soc_specific: true,
 }
 
