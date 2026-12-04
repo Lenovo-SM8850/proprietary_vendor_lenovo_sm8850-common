@@ -1501,7 +1501,6 @@ PRODUCT_PACKAGES += \
     vendor.display.postproc@1.0 \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
-    vendor.lenovo.hardware.touchscreen-V5-ndk \
     vendor.lenovo.hardware.ufs-V1-ndk \
     vendor.lenovo.hardware.vibrator_dual-V1-ndk \
     vendor.qti.ImsRtpService-V2-ndk \
@@ -1717,7 +1716,6 @@ PRODUCT_PACKAGES += \
     snapdragon_services.xml \
     vendor.dolby.media.c2-default-service-dax.xml \
     vendor.dolby.media.c2-service-vision.xml \
-    vendor.lenovo.hardware.touchscreen-service.xml \
     vendor.lenovo.hardware.ufs-service.xml \
     vendor.lenovo.hardware.vibrator_dual-service.xml \
     vendor.qti.MemHal.xml \
