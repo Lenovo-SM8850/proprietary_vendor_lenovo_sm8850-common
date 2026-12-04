@@ -1800,12 +1800,7 @@ PRODUCT_PACKAGES += \
     init.kernel.post_boot-alor \
     init.kernel.post_boot-canoe \
     init.qcom.class_core \
-    init.qcom.coex \
-    init.qcom.efs.sync \
     init.qcom.sdio \
-    init.qcom.sensors \
-    init.qti.kernel.debug-alor \
-    init.qti.kernel.early_debug-canoe \
     init.qti.kernel \
     init.qti.keymaster \
     init.qti.write \
@@ -1821,7 +1816,6 @@ PRODUCT_PACKAGES += \
     power_off_alarm \
     poweropt-service \
     ppd \
-    qca6234-service \
     qdcmss \
     qesdk-manager \
     qesdk-secmanager \
