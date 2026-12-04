@@ -290,7 +290,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/trusteduilistener.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trusteduilistener.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-default-service-dax.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dolby.media.c2-service-vision.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-service-vision.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.lenovo.hardware.display-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.display-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.lenovo.hardware.ufs-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.ufs-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qsap.qapeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.qapeservice.rc \
@@ -1502,7 +1501,6 @@ PRODUCT_PACKAGES += \
     vendor.display.postproc@1.0 \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
-    vendor.lenovo.hardware.display-V1-ndk \
     vendor.lenovo.hardware.touchscreen-V5-ndk \
     vendor.lenovo.hardware.ufs-V1-ndk \
     vendor.lenovo.hardware.vibrator_dual-V1-ndk \
@@ -1719,7 +1717,6 @@ PRODUCT_PACKAGES += \
     snapdragon_services.xml \
     vendor.dolby.media.c2-default-service-dax.xml \
     vendor.dolby.media.c2-service-vision.xml \
-    vendor.lenovo.hardware.display-service.xml \
     vendor.lenovo.hardware.touchscreen-service.xml \
     vendor.lenovo.hardware.ufs-service.xml \
     vendor.lenovo.hardware.vibrator_dual-service.xml \
@@ -1772,7 +1769,6 @@ PRODUCT_PACKAGES += \
     vendor.dolby.dms.service \
     vendor.dolby.media.c2-default-service-dax \
     vendor.dolby.media.c2-service-vision \
-    vendor.lenovo.hardware.display-service \
     vendor.lenovo.hardware.ufs-service \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.hardware.alarm-service \
