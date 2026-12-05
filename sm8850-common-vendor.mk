@@ -806,7 +806,6 @@ PRODUCT_PACKAGES += \
     libllvm-qcom \
     libllvm-qgl \
     liblmutils-ns \
-    libloadalgo_stub \
     libloadtrusteduiapp \
     libloc_api_v02 \
     libloc_api_wds \
