@@ -8,8 +8,6 @@ PRODUCT_SOONG_NAMESPACES += \
 PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/odm/etc/aac_richtap_l.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap_l.config \
     vendor/lenovo/sm8850-common/proprietary/odm/etc/aac_richtap_r.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap_r.config \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n00.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n00.sm8845.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n01.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n01.sm8845.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n02.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n05.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n05.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n06.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n06.bin \
@@ -26,15 +24,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n24.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n24.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n25.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n25.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n28.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n28.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n35.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n35.sm8845.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n36.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n36.sm8845.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n38.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n38.sm8845.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n39.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n39.sm8845.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n43.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n43.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n44.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n44.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n45.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n45.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n50.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n50.sm8845.bin \
-    vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n51.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n51.sm8845.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n54.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n54.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n56.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n56.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n57.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n57.bin \
@@ -93,98 +85,35 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/wfd-system-ext-privapp-permissions-qti.xml \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/seccomp_policy/wfdservice64.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/wfdservice64.policy \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/wfdconfigsink.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/wfdconfigsink.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/5GNR_LTE_CN_V9.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/5GNR_LTE_CN_V9.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/FIT_V24_2_volte_full_ip.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/FIT_V24_2_volte_full_ip.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/FIT_V24_3_audio.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/FIT_V24_3_audio.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/MM_audio_playback_capture_v2.0.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/MM_audio_playback_capture_v2.0.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/Record_playback.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/Record_playback.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/ZUI_Full.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/ZUI_Full.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/ZUI_Simplified.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/ZUI_Simplified.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/ZUI_TPUT.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/ZUI_TPUT.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_acdb_cal.acdb \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/IDP_UPD/IDP_UPD_workspaceFileXml.qwsp \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/ffv_models/ffv__6.1.3_0.1__eai_5.6.0_enpu_v6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__6.1.3_0.1__eai_5.6.0_enpu_v6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/ffv_models/ffv__7.0.1_0.1__eai_5.6_enpu_v6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__7.0.1_0.1__eai_5.6_enpu_v6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/ffv_models/ffv__7.0.1_0.2__eai_5.6_enpu_v6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__7.0.1_0.2__eai_5.6_enpu_v6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/ffv_models/ffv__7.1.1_0.2__eai_5.6_enpu_v6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/ffv__7.1.1_0.2__eai_5.6_enpu_v6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/ffv_models/hk01b_relu_eAI_5.6_eNPU_V6_adsp_i.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/ffv_models/hk01b_relu_eAI_5.6_eNPU_V6_adsp_i.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/click.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/click.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/double_click.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/double_click.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/heavy_click.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/heavy_click.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/pop.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/pop.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_1.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_1.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_2.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_2.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_3.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_3.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_4.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_4.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_5.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_5.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_6.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_6.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_7.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_7.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/reserved_8.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/reserved_8.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/texture_tick.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/texture_tick.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/thud.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/thud.pcm \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tick.pcm:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tick.pcm \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_cdp.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_cdp.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_mtp.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_mtp.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_qrd.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tuning_data/haptics_rx_tuning_0_qrd.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tuning_data/haptics_vi_tuning_0_cdp.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tuning_data/haptics_vi_tuning_0_cdp.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tuning_data/haptics_vi_tuning_0_mtp.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tuning_data/haptics_vi_tuning_0_mtp.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/haptics_data/tuning_data/haptics_vi_tuning_0_qrd.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/haptics_data/tuning_data/haptics_vi_tuning_0_qrd.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.7_enpu3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.7_enpu3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.36_enpu2.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.36_enpu2.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.10.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.10.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.36_enpu2_comp.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.3.0_0.1__3.0.0_0.0__eai_1.36_enpu2_comp.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.6.3_0.0__3.0.0_0.0__3.1.1.0_0.0__3.2.0_0.0__eai_2.7_enpu_v3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.6.3_0.0__3.0.0_0.0__3.1.1.0_0.0__3.2.0_0.0__eai_2.7_enpu_v3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.6.3_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.6.3_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.6.5_0.0__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.10_enpuv3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.6.5_0.0__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.10_enpuv3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.20_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.20_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.2_0.0__3.0.0_0.0__eai_1.36_enpu2.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.5_0.0__3.0.0_0.0__3.1.1.0_0.0__3.2.0_0.0__eai_2.7_enpu_v3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.5_0.0__3.0.0_0.0__3.1.1.0_0.0__3.2.0_0.0__eai_2.7_enpu_v3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.5_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.5_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.6_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.6_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.7_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.7_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.8_0.0__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.10_enpuv3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.8_0.0__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.10_enpuv3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.7.8_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.7.8_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.2_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.0__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.0__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.2_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__2.9.6_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.0.0_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__2.9.6_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.0.0_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.60.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.60.0_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.14_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_0.0__19.0.1_0.0__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.14_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.6.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.21_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.21_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.21_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.0.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.21_1.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__11.0.0_1.0__19.0.1_1.0__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.2_0.0__3.0.0_0.0__3.1.1.0_0.0__3.2.0_0.0__eai_2.7_enpu_v3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.2_0.0__3.0.0_0.0__3.1.1.0_0.0__3.2.0_0.0__eai_2.7_enpu_v3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.3_0.0__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.10_enpuv3.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.3_0.0__3.0.0_0.0__3.1.0_0.0__3.2.0_0.0__eai_2.10_enpuv3.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.0_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__4.8.4_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.1_0.0__3.2.0_0.1__eai_3.4_enpuv4.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.2_enpuv5.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.3.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.2_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.3_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.3_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_4.6_enpuv5.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_ns_models/fai__8.0.3_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_ns_models/fai__8.0.3_0.0__3.0.0_0.0__3.1.2_0.0__3.2.0_0.1__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_5.3.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_5.3.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_5.6.0_enpuv6.pmd:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/nn_vad_models/fai__3.0.0_0.0__eai_5.6.0_enpuv6.pmd \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/sdz_model/sdz_model.bin:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/sdz_model/sdz_model.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.5.eai:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.5.eai \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.8.eai:$(TARGET_COPY_OUT_VENDOR)/etc/acdbdata/wnr_models/wind_filter__1.0__48k__2ch__16b__eai_5.8.eai \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_configurations_qti.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_configurations_qti.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/aidl/le_audio/aidl_default_audio_set_scenarios_qti.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_audio_set_scenarios_qti.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/aidl/le_audio/aidl_default_vendor_audio_set_scenarios_qti.json:$(TARGET_COPY_OUT_VENDOR)/etc/aidl/le_audio/aidl_default_vendor_audio_set_scenarios_qti.json \
@@ -195,50 +124,12 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/bpf/qmsUidStats.o:$(TARGET_COPY_OUT_VENDOR)/etc/bpf/qmsUidStats.o \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/camera/camxoverridesettings.txt:$(TARGET_COPY_OUT_VENDOR)/etc/camera/camxoverridesettings.txt \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/cgroups.json:$(TARGET_COPY_OUT_VENDOR)/etc/cgroups.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/configstore/wigig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/configstore/wigig.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/copy_aplog_dirs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/copy_aplog_dirs.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/country_code_list.xml:$(TARGET_COPY_OUT_VENDOR)/etc/country_code_list.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/data/nicm_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/nicm_config.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/data/tlpd_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/data/tlpd_oem_config.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU1010.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1010.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU10__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU10__.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU11__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU11__.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU1230.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1230.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU1240.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1240.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU12__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU12__.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU1310.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU1310.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU13__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU13__.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU880.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU880.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU970.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU970.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU980.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU980.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/DPU9__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/DPU9__.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/advanced_sf_offsets.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/advanced_sf_offsets.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_Sharp_qhd_cmd_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_Sharp_qhd_cmd_mode_dsi_panel.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_Sharp_qhd_video_mode_dsi_panel.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_Sharp_qhd_video_mode_dsi_panel.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC_CPHY.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_nt37801_amoled_video_mode_dsi_csot_panel_with_DSC_CPHY.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_nt37802_video_PSR_amoled_VHM_120hz_dsi_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_nt37802_video_PSR_amoled_VHM_120hz_dsi_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_r66451_amoled_video_mode_dsi_visionox_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_r66451_amoled_video_mode_dsi_visionox_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_vtdr6130_amoled_qsync_cmd_mode_dsi_visionox_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_vtdr6130_amoled_qsync_video_mode_dsi_visionox_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/backlight_calib_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/backlight_calib_vtdr6130_amoled_video_mode_dsi_visionox_panel_with_DSC.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC_CPHY.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/nt37801_amoled_cmd_mode_dsi_csot_panel_with_DSC_CPHY.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/nt37801_amoled_qsync_cmd_mode_dsi_csot_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/nt37801_amoled_qsync_cmd_mode_dsi_csot_panel_with_DSC.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/nt37801_amoled_qsync_video_mode_dsi_csot_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/nt37801_amoled_qsync_video_mode_dsi_csot_panel_with_DSC.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/nt37801_amoled_video_mode_dsi_csot_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/nt37801_amoled_video_mode_dsi_csot_panel_with_DSC.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/nt37801_amoled_video_mode_dsi_csot_panel_with_DSC_CPHY.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/nt37801_amoled_video_mode_dsi_csot_panel_with_DSC_CPHY.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/pipe_config_DPU11__.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/pipe_config_DPU11__.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/thermallevel_to_fps.xml:$(TARGET_COPY_OUT_VENDOR)/etc/display/thermallevel_to_fps.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/display/vtdr6130_amoled_cmd_mode_dsi_visionox_panel_with_DSC.json:$(TARGET_COPY_OUT_VENDOR)/etc/display/vtdr6130_amoled_cmd_mode_dsi_visionox_panel_with_DSC.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/gnss_antenna_info.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gnss_antenna_info.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/gpfspath_oem_config.xml:$(TARGET_COPY_OUT_VENDOR)/etc/gpfspath_oem_config.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/gps.conf:$(TARGET_COPY_OUT_VENDOR)/etc/gps.conf \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/gps_diag.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/gps_diag.cfg \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/hostapd/hostapd.accept:$(TARGET_COPY_OUT_VENDOR)/etc/hostapd/hostapd.accept \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/hostapd/hostapd.deny:$(TARGET_COPY_OUT_VENDOR)/etc/hostapd/hostapd.deny \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/hostapd/hostapd_default.conf:$(TARGET_COPY_OUT_VENDOR)/etc/hostapd/hostapd_default.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.biometrics.face@4.0-service.face.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.biometrics.face@4.0-service.face.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.bluetooth@aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.bluetooth@aidl-service-qti.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/android.hardware.drm@1.1-service.wfdhdcp.rc \
@@ -259,7 +150,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/dms-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dms-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/dvs-aidl-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/feature_enabler_client.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/feature_enabler_client.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.embmssl_server.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.embmssl_server.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.qt-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qt-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.qti.media.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.media.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.qti.qcv.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.qti.qcv.rc \
@@ -279,7 +169,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qdcmss.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qdcmss.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qesdk-manager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qesdk-manager.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qesdk-secmanager.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qesdk-secmanager.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qguard.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qguard.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qmipriod.debug.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.debug.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qmipriod.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qmipriod.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/qms.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/qms.rc \
@@ -293,19 +182,16 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qsap.qapeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.qapeservice.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qsap.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.sensors.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.MemHal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.MemHal-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.diag.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.fastrpc.pd-default-config.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.fastrpc.pd-default-config.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.alarm-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.alarm-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.c2pa-aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.c2pa-aidl-service-qti.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.capabilityconfigstore-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.display.color-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.display.color-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.dsp-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.dsp-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.minkipcbinder@1.0-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.perf2-hal-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.secureprocessor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.secureprocessor.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.sensorscalibrate-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.sensorscalibrate-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.trustedui-aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.trustedui-aidl-service-qti.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2@1.0-service.rc \
@@ -323,8 +209,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/PreKillFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/PreKillFeature.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/PrefAppsFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/PrefAppsFeature.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/ProCompFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/ProCompFeature.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/QGPE.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/QGPE.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/QGPEActionMap.xml:$(TARGET_COPY_OUT_VENDOR)/etc/lm/QGPEActionMap.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/prekill/prekill_2GB.data:$(TARGET_COPY_OUT_VENDOR)/etc/lm/prekill/prekill_2GB.data \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/prekill/prekill_4GB.data:$(TARGET_COPY_OUT_VENDOR)/etc/lm/prekill/prekill_4GB.data \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/lm/prekill/prekill_6GB.data:$(TARGET_COPY_OUT_VENDOR)/etc/lm/prekill/prekill_6GB.data \
@@ -361,13 +245,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/models/acd/music.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/music.eai \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/models/acd/speech.eai:$(TARGET_COPY_OUT_VENDOR)/etc/models/acd/speech.eai \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/models/mma/nvd_enpu_off.bin:$(TARGET_COPY_OUT_VENDOR)/etc/models/mma/nvd_enpu_off.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/models/mma/nvd_enpu_on.bin:$(TARGET_COPY_OUT_VENDOR)/etc/models/mma/nvd_enpu_on.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/models/mma/vad_enpu_off.bin:$(TARGET_COPY_OUT_VENDOR)/etc/models/mma/vad_enpu_off.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/models/mma/vad_enpu_on.bin:$(TARGET_COPY_OUT_VENDOR)/etc/models/mma/vad_enpu_on.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/mpam/MPAMOptConfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/mpam/MPAMOptConfig.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/mpam/config.json:$(TARGET_COPY_OUT_VENDOR)/etc/mpam/config.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/mpam/usecases_full.json:$(TARGET_COPY_OUT_VENDOR)/etc/mpam/usecases_full.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/pc_ss_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/pc_ss_config.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/avcsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/avcsysnodesconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/commonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonresourceconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/commonsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonsysnodesconfigs.xml \
@@ -375,7 +255,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/qapegameconfig.txt:$(TARGET_COPY_OUT_VENDOR)/etc/perf/qapegameconfig.txt \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/targetresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetresourceconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/targetsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetsysnodesconfigs.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/testtargetresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/testtargetresourceconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/permissions/android.hardware.keystore.app_attest_key.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.hardware.keystore.app_attest_key.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/permissions/android.software.device_id_attestation.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/android.software.device_id_attestation.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/permissions/privapp-permissions-qti-vendor.xml:$(TARGET_COPY_OUT_VENDOR)/etc/permissions/privapp-permissions-qti-vendor.xml \
@@ -386,168 +265,8 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/pwr/OffScreenPowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/OffScreenPowerOptFeature.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/pwr/PowerFeatureConfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/PowerFeatureConfig.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/pwr/VideoPowerOptFeature.xml:$(TARGET_COPY_OUT_VENDOR)/etc/pwr/VideoPowerOptFeature.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/qguard.json:$(TARGET_COPY_OUT_VENDOR)/etc/qguard.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/qspa/nav_disabled.rc:$(TARGET_COPY_OUT_VENDOR)/etc/qspa/nav_disabled.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/qspa/nsp_disabled.rc:$(TARGET_COPY_OUT_VENDOR)/etc/qspa/nsp_disabled.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/recovery-resource.dat:$(TARGET_COPY_OUT_VENDOR)/etc/recovery-resource.dat \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_10.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_10.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_100.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_100.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_15.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_15.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_20.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_20.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_25.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_25.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_30.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_30.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_35.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_35.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_40.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_40.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_45.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_45.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_50.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_50.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_55.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_55.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_60.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_60.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_65.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_65.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_70.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_70.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_75.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_75.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_80.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_80.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_85.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_85.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_90.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_90.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_95.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_95.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_float_charger_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_float_charger_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_float_charger_1.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_float_charger_1.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_no_battery.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_no_battery.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_1.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_1.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_2.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_2.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_3.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_3.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_4.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_4.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_6.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_6.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_7.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_7.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_8.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_8.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_9.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_9.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_text_percent.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_text_percent.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_tp_high.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_tp_high.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Charging_tp_low.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Charging_tp_low.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_10.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_10.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_100.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_100.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_15.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_15.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_20.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_20.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_25.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_25.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_30.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_30.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_35.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_35.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_40.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_40.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_45.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_45.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_50.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_50.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_55.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_55.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_60.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_60.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_65.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_65.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_70.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_70.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_75.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_75.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_80.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_80.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_85.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_85.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_90.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_90.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Fast_charging_95.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Fast_charging_95.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_10.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_10.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_100.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_100.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_15.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_15.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_20.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_20.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_25.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_25.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_30.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_30.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_35.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_35.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_40.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_40.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_45.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_45.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_50.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_50.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_55.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_55.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_60.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_60.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_65.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_65.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_70.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_70.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_75.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_75.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_80.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_80.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_85.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_85.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_90.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_90.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1600_2560/charger/Plugout_95.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1600_2560/charger/Plugout_95.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_10.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_10.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_100.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_100.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_15.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_15.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_20.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_20.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_25.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_25.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_30.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_30.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_35.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_35.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_40.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_40.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_45.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_45.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_50.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_50.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_55.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_55.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_60.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_60.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_65.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_65.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_70.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_70.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_75.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_75.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_80.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_80.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_85.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_85.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_90.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_90.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_95.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_95.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_float_charger_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_float_charger_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_float_charger_1.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_float_charger_1.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_no_battery.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_no_battery.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_1.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_1.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_2.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_2.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_3.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_3.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_4.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_4.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_6.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_6.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_7.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_7.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_8.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_8.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_9.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_9.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_text_percent.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_text_percent.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_tp_high.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_tp_high.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Charging_tp_low.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Charging_tp_low.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_10.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_10.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_100.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_100.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_15.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_15.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_20.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_20.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_25.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_25.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_30.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_30.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_35.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_35.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_40.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_40.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_45.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_45.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_50.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_50.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_55.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_55.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_60.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_60.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_65.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_65.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_70.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_70.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_75.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_75.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_80.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_80.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_85.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_85.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_90.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_90.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Fast_charging_95.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Fast_charging_95.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_0.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_0.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_10.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_10.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_100.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_100.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_15.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_15.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_20.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_20.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_25.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_25.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_30.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_30.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_35.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_35.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_40.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_40.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_45.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_45.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_5.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_5.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_50.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_50.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_55.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_55.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_60.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_60.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_65.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_65.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_70.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_70.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_75.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_75.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_80.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_80.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_85.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_85.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_90.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_90.png \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/res/images/WQHD_1840_2944/charger/Plugout_95.png:$(TARGET_COPY_OUT_VENDOR)/etc/res/images/WQHD_1840_2944/charger/Plugout_95.png \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sap.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sap.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sec_config:$(TARGET_COPY_OUT_VENDOR)/etc/sec_config \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/c2pa_network.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/c2pa_network.policy \
@@ -561,7 +280,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qsap_dcfd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qsap_dcfd.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qsap_mpamsvc.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qsap_mpamsvc.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qsap_sensors.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qsap_sensors.policy \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qti-systemd.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qti-systemd.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/syshealthmon.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/syshealthmon.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/vendor.qti.hardware.dsp.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/vendor.qti.hardware.dsp.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/wfdhdcphalservice.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/wfdhdcphalservice.policy \
@@ -654,7 +372,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/sns_tilt_to_wake.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_tilt_to_wake.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/sns_transport_ppe.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_transport_ppe.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/sns_reg_config:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/sns_reg_config \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors_diag.cfg:$(TARGET_COPY_OUT_VENDOR)/etc/sensors_diag.cfg \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/ssg/c2pa_enroll_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/c2pa_enroll_config.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/ssg/c2pa_network_config.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/c2pa_network_config.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/ssg/tz_whitelist.json:$(TARGET_COPY_OUT_VENDOR)/etc/ssg/tz_whitelist.json \
@@ -710,19 +427,12 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/118_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/118_Haptic_Right_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/119_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/119_Haptic_Right_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/11_earthquake_light_synchronization.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/11_earthquake_light_synchronization.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/144_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/144_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/144_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/144_Haptic_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/145_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/145_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/145_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/145_Haptic_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/146_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/146_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/146_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/146_Haptic_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/147_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/147_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/147_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/147_Haptic_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/148_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/148_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/148_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/148_Haptic_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/149_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/149_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/149_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/149_Haptic_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/150_Haptic_Left_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/150_Haptic_Left_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/150_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/150_Haptic_Right_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/151_AGT_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/151_AGT_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/152_Aircraft_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/152_Aircraft_Right_RTP.bin \
@@ -798,7 +508,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/221_Lenovo_Symphony_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/221_Lenovo_Symphony_Right_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/222_Teleport_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/222_Teleport_Right_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/223_GameMoment_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/223_GameMoment_Right_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/223_SecretGarden_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/223_SecretGarden_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/224_Silence_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/224_Silence_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/226_Stars_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/226_Stars_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/227_SunnyDay_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/227_SunnyDay_RTP.bin \
@@ -826,67 +535,18 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/6_on.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/6_on.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/7_aduio.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/7_aduio.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/8_strobe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/8_strobe.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b03:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b03 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b05 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b06 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b07 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b10 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b11 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b12 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b13 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b14 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b15 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b16 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP.b19 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b05 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b06 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b07 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b10 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b11 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b12 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b13 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b14 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b15 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b16 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_1.b19:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_1.b19 \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/Ding_RTP_23.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/Ding_RTP_23.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/Dreams_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/Dreams_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/MaLing1_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/MaLing1_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/Stars2_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/Stars2_RTP.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/TribalLangua_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/TribalLangua_RTP.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/arcface_ta.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b02 \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw22xxx_cfg_led_off.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw22xxx_cfg_led_off.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw22xxx_fw.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw22xxx_fw.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw8697_haptic.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_haptic.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw8697_rtp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw8697_rtp.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b04:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b04 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b05:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b05 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b06:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b06 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b07:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b07 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b10:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b10 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b11:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b11 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b12:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b12 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b13:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b13 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b14:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b14 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b15:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b15 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b16:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b16 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b17:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b17 \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/evass.b18:$(TARGET_COPY_OUT_VENDOR)/firmware/evass.b18 \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/factory_all_on_blue.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/factory_all_on_blue.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/factory_all_on_green.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/factory_all_on_green.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/factory_all_on_red.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/factory_all_on_red.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/factory_all_on_white.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/factory_all_on_white.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80000_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_aqe.fw \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80000_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_gmu.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80000_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80000_sqe.fw \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80200_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_aqe.fw \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80200_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_gmu.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80200_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80200_sqe.fw \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80900_aqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_aqe.fw \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80900_gmu.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_gmu.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80900_sqe.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_sqe.fw \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/gen80900_zap.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/gen80900_zap.mbn \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/haptic_ram.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_ram.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/haptic_rtp.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_rtp.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/haptic_rtp_auto_sin.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_rtp_auto_sin.bin \
@@ -894,7 +554,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/haptic_rtp_lighthouse.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_rtp_lighthouse.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/haptic_rtp_osc_24K_5s.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_rtp_osc_24K_5s.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/haptic_rtp_silk.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/haptic_rtp_silk.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/wigig.ini:$(TARGET_COPY_OUT_VENDOR)/firmware/wigig.ini \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/bitmlconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/bitmlconfig.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/camxfl115indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl115indices.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/camxfl300v1indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v1indices.bin \
@@ -904,24 +563,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.default.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.sm8850.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_lpai_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_lpai_ois.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx858.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg0.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg0.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg1.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg2.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.sensormodule.sony_imx888.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.sony_imx888.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_s5kjn5.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_shinetech_ov32c.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_shinetech_ov32c.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_sony_imx888.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_sony_imx888.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_tpg.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_tpg.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_tpg2.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_s5kjn5.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_s5kjn5.canoe.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.shinetech_ov32c.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.shinetech_ov32c.canoe.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.sony_imx888.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sony_imx888.canoe.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.tpg.art.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg.art.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.tpg.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg.canoe.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/com.qti.tuned.tpg2.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg2.canoe.bin \
@@ -931,9 +575,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigsecure.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/ov32c4c_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/ov32c4c_4.pb \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/camera/s5kjn5_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/s5kjn5_3.pb \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn1nrt430.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1nrt430.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn1nrt43270.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1nrt43270.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn1rt1690_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt1690_vga.bin \
@@ -941,7 +583,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn1rt430_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt430_vga.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn1rt43270_vga.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn1rt43270_vga.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn2all.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn2all.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn3_video.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn3_video.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/lib64/qsn3all.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/qsn3all.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/rfs/rfs_symlinks:$(TARGET_COPY_OUT_VENDOR)/rfs/rfs_symlinks
 
@@ -953,17 +594,6 @@ PRODUCT_PACKAGES += \
     c2.dolby.store \
     c2.dolby.vision.dec \
     c2.dolby.vision.sec.dec \
-    com.qti.sensor.imx481 \
-    com.qti.sensor.imx563 \
-    com.qti.sensor.imx576 \
-    com.qti.sensor.imx586 \
-    com.qti.sensor.imx588 \
-    com.qti.sensor.imx686 \
-    com.qti.sensor.imx688 \
-    com.qti.sensor.imx766 \
-    com.qti.sensor.imx888 \
-    com.qti.sensor.ov64b40 \
-    com.qti.sensor.s5k2x5sp \
     com.qti.hvx.addconstant \
     com.qti.hvx.binning \
     com.qti.node.afbfusion \
@@ -974,20 +604,10 @@ PRODUCT_PACKAGES += \
     com.qti.node.swvrt \
     com.qti.stats.caflogicaldriver \
     com.qti.stats.statsgenerator \
-    libdepthmapwrapper \
-    libdepthmapwrapper_secure \
     camx.device-impl \
     camx.provider-impl \
     com.qualcomm.mcx.distortionmapper \
     com.qualcomm.qti.cslcustomhw \
-    com.qualcomm.qti.imscmservice@1.0 \
-    com.qualcomm.qti.imscmservice@2.0 \
-    com.qualcomm.qti.imscmservice@2.1 \
-    com.qualcomm.qti.imscmservice@2.2 \
-    com.qualcomm.qti.uceservice@2.0 \
-    com.qualcomm.qti.uceservice@2.1 \
-    com.qualcomm.qti.uceservice@2.2 \
-    com.qualcomm.qti.uceservice@2.3 \
     eglSubDriverAndroid \
     libEGL_adreno \
     libGLESv1_CM_adreno \
@@ -995,27 +615,21 @@ PRODUCT_PACKAGES += \
     libVkLayer_ADRENO_qprofiler \
     libq3dtools_adreno \
     libq3dtools_esx \
-    ftm_fm_lib \
     android.hardware.bluetooth.audio-impl-qti \
     android.hardware.bluetooth.audio_sw \
     android.hardware.bluetooth.lmp_event-impl-qti \
     android.hardware.bluetooth@1.0-impl-qti \
     android.hardware.bluetooth@aidl-impl-qti \
     android.hardware.gnss-aidl-impl-qti \
-    audio.bluetooth_qti.default \
     libaudiocorehal.default \
     libaudiocorehal.qti \
-    libqtigatekeeper \
     libspuqtigatekeeper \
     mbedtls_qti \
     vendor.qti.hardware.alarm-impl \
     vendor.qti.hardware.bluetooth.btavsprovider-impl-qti \
     vendor.qti.hardware.bluetooth.finder-impl-qti \
     vendor.qti.hardware.bluetooth.xpanprovider-impl-qti \
-    vendor.qti.hardware.bluetooth_audio@2.0-impl \
-    vendor.qti.hardware.bluetooth_audio@2.1-impl \
     vendor.qti.hardware.bttpi-impl \
-    vendor.qti.hardware.capabilityconfigstore-impl \
     vendor.qti.hardware.fm-impl \
     vendor.qti.hardware.servicetrackeraidl-impl \
     vulkan.adreno \
@@ -1038,7 +652,6 @@ PRODUCT_PACKAGES += \
     libFlacSwDec \
     libGPreqcancel \
     libGPreqcancel_svc \
-    libOmxCore \
     libOpenCL \
     libOpenCL_adreno \
     libQSEEComAPI \
@@ -1048,7 +661,6 @@ PRODUCT_PACKAGES += \
     libTrustedInputAIDL \
     libTrustedInputUtils \
     libTrustedUIAIDL \
-    libVirtClientInterface \
     libaacvibrator \
     libadm \
     libadreno_app_profiles \
@@ -1056,10 +668,7 @@ PRODUCT_PACKAGES += \
     libadreno_utils \
     libadsp_default_listener \
     libadsprpc \
-    libagmmixer \
     libaidenoiser \
-    libaidenoiserv2 \
-    libaodoptfeature \
     libar-pal \
     libarcsoft_face_biometric \
     libarcsoft_face_mink \
@@ -1067,22 +676,18 @@ PRODUCT_PACKAGES += \
     libarcsoft_qnnhtp \
     libarcsoft_video_superportrait \
     libarmemlog \
-    libaudio_log_utils \
     libaudiofeaturestats \
     libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
     libbacklight-calib \
-    libbase64 \
     libbatching \
     libbiometricsface_ca.arcsoft \
     libbitmlengine \
     libbluetooth_audio_session_aidl_qti \
     libbluetooth_audio_session_qti \
     libbluetooth_audio_session_qti_2_1 \
-    libbt-hidlclient \
     libbtnv \
     libcacertclient \
-    libcamxifestriping \
     libcamxjumbfcomposer \
     libcamxncsdatafactory \
     libcamxswprocessalgo \
@@ -1094,7 +699,6 @@ PRODUCT_PACKAGES += \
     libcdfw_remote_api \
     libcdsp_default_listener \
     libcdsprpc \
-    libcert_parse.wpa_s \
     libchilog \
     libclstc_algorithm_adapter \
     libclstc_gcp_adapter \
@@ -1108,15 +712,12 @@ PRODUCT_PACKAGES += \
     libdapparamstorage \
     libdataitems \
     libdeccfg \
-    libdepthcomputation \
     libdev_bt \
     libdiag \
-    libdiagjni \
     libdigital-dimming \
     libdisplayskuutils \
     libdlbdsservice \
     libdlbpreg \
-    libdmap_consent_sdk \
     libdmshal \
     libdolbyclstc \
     libdolbydecoderprocessor \
@@ -1124,19 +725,14 @@ PRODUCT_PACKAGES += \
     libdolbyottcameracontrol \
     libdolbyproxyandroid \
     libdolbyui \
-    libdpp_manager \
-    libdrmMinimalfsHelper \
     libdrmfs \
     libdrmtime \
     libdscaalgo \
     libdsd2pcm \
     libdsi_netctrl \
     libdsutils \
-    libeepromcutter \
-    libembmsservice \
     libengineplugin \
     libfaceid_ca_proxy.arcsoft \
-    libfastcrc \
     libfastcvdsp_stub \
     libfastcvopt \
     libfeutils \
@@ -1147,12 +743,10 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgps.utils \
     libgpt \
-    libgptStaticHelper \
     libgpudataproducer \
     libgsl \
     libhdcp1prov \
     libhdcp2p2prov \
-    libhdcpsrm \
     libhdr10plus \
     libhdr_als_adapter \
     libhdr_backlight_adapter \
@@ -1160,7 +754,6 @@ PRODUCT_PACKAGES += \
     libhdr_tm \
     libhdrdynamic \
     libhdrdynamicootf \
-    libhwfenceclient \
     libhwlispcffdump \
     libiccprofile \
     libidl \
@@ -1172,8 +765,6 @@ PRODUCT_PACKAGES += \
     libjpege \
     libkcl \
     libkernelmanager \
-    libkeymasterdeviceutils \
-    libkeymasterutils \
     liblbs_core \
     liblearningmodule \
     liblistensoundmodel2vendor \
@@ -1182,7 +773,6 @@ PRODUCT_PACKAGES += \
     libllvm-qcom \
     libllvm-qgl \
     liblmutils-ns \
-    libloadalgo_stub \
     libloadtrusteduiapp \
     libloc_api_v02 \
     libloc_api_wds \
@@ -1203,8 +793,6 @@ PRODUCT_PACKAGES += \
     libmctfengine_stub \
     libmdmdetect \
     libmdsprpc \
-    libmemgen \
-    libmemhalutils \
     libmemperfd \
     libmemutils \
     libmeters-ns \
@@ -1213,21 +801,15 @@ PRODUCT_PACKAGES += \
     libminkdescriptor \
     libminkipcbinder_vendor \
     libminksocket_vendor \
-    libmiracast \
     libmlremosaicengine \
-    libmm-hdcpmgr \
-    libmm-omxcore \
     libmmcamera_bestats \
     libmmcamera_lscv35 \
-    libmmcamera_mfnr \
-    libmmcamera_mfnr_t4 \
     libmmcamera_pdpc \
     libmmosal_vendor \
     libmmrtpdecoder_vendor \
     libmmrtpencoder_vendor \
     libmodem_device_ids \
     libmpbase \
-    libnative-api \
     libnicm \
     libnicm_dsi \
     libnicm_interface \
@@ -1236,19 +818,16 @@ PRODUCT_PACKAGES += \
     libnicm_netlink \
     libnicm_recovery \
     libnicm_utils \
-    libnicm_vh \
     libnspextensioncopyservice \
     libnspextensiongenericqnnservice \
     libnspextensionsuperresolutionservice \
     libnspframework \
-    liboem_specific \
     libois_channel_stub \
     liboischannel \
     libopencv \
     libopencv3a \
     libopencv_core \
     libopencv_imgproc \
-    libopencv_leai \
     libops \
     libos \
     libpal_net_if \
@@ -1260,12 +839,9 @@ PRODUCT_PACKAGES += \
     libperfioctl \
     libperipheral_client \
     libpinner \
-    libplatformconfig \
-    libpowercallback \
     libpowercore \
     libprefapps \
     libprocomp \
-    libproj_qmot_tracker \
     libproj_sot \
     libq-perflog \
     libqasr \
@@ -1280,7 +856,6 @@ PRODUCT_PACKAGES += \
     libqcbor \
     libqcc_file_agent \
     libqcc_sdk \
-    libqcci_legacy \
     libqcmaputils \
     libqcodec2_base \
     libqcodec2_basecodec \
@@ -1289,12 +864,10 @@ PRODUCT_PACKAGES += \
     libqcodec2_filterbase \
     libqcodec2_hooks \
     libqcodec2_imgtxrfilter \
-    libqcodec2_mockfilter \
     libqcodec2_platform \
     libqcodec2_streaminteg_filter \
     libqcodec2_utils \
     libqcodec2_v4l2codec \
-    libqconfigclient \
     libqcrilNrFramework \
     libqcrilNrLogger \
     libqcrilNrQtiMutex \
@@ -1302,7 +875,6 @@ PRODUCT_PACKAGES += \
     libqcrildatactl \
     libqdcm-algo \
     libqdcm-json-mode-parser \
-    libqdcm-mode-parser \
     libqdi \
     libqdp \
     libqdpr \
@@ -1317,27 +889,16 @@ PRODUCT_PACKAGES += \
     libqmi_client_qmux \
     libqmi_common_so \
     libqmi_csi \
-    libqmi_csvt_srvc \
     libqmi_encdec \
-    libqmi_legacy \
     libqmiservices \
     libqms \
-    libqms_client \
-    libqms_coex_sdk \
-    libqms_optimized_route_mgr_sdk \
-    libqms_packetstats_sdk \
-    libqms_sdf_sdk \
     libqrtr \
     libqrtrclient \
     libqseed3 \
     libqsh_ble_pb \
-    libqshcamera \
     libqshcamera_sensinghubapi \
-    libqshutils \
     libqsocket \
     libqspm-mem-utils-vendor \
-    libqtbase \
-    libqti-MemHal-client \
     libqti-appclassifier \
     libqti-engine-loader \
     libqti-jankrescue \
@@ -1354,15 +915,11 @@ PRODUCT_PACKAGES += \
     libqti-utils \
     libqtigefar \
     libqtiidentitycredential \
-    libqtikeymaster4 \
     libqtivibratoreffect-lenovo \
     libqtivibratoreffectoffload-lenovo \
-    libqtjsonhelper \
     librcc \
     librcmask \
-    libreffeature \
     librpmb \
-    librpmbStaticHelper \
     libscveCommon \
     libscveCommon_stub \
     libscveObjectSegmentation \
@@ -1377,7 +934,6 @@ PRODUCT_PACKAGES += \
     libsensinghubapi-prop \
     libsensinghubapi \
     libsensinghubsession \
-    libsensorcal \
     libsession_ar \
     libsession_compress \
     libsession_pcm \
@@ -1388,34 +944,20 @@ PRODUCT_PACKAGES += \
     libsi \
     libskewknob \
     libslimclient \
-    libsmemlog \
-    libsn220u_fw \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
-    libsns_device_mode_stub \
     libsns_direct_channel_stub \
-    libsns_dynamic_loader_stub \
     libsns_registry_skel \
-    libsns_remote_proc_state_stub \
-    libsnsapi \
     libsnsdiaglog \
     libsnsutils \
     libsoc_helper \
-    libsoc_helper_jni \
     libspcom \
-    libspectre \
     libspl \
     libspukeymint \
     libspukeymintdeviceutils \
     libspukeymintprovision \
     libspukeymintutils \
-    libssc_default_listener \
-    libstagefrighthw \
-    libstandbyfeature \
     libstcMotoColor \
-    libstreamparser \
-    libstreamprocessor \
-    libsubsystem_control \
     libsuidlookup \
     libsv \
     libsv_common \
@@ -1428,7 +970,6 @@ PRODUCT_PACKAGES += \
     libtaautoload \
     libtensorflowlite_c_qcom \
     libtestutils \
-    libtfestriping \
     libtflite_fd \
     libthermalclient \
     libthreadutils \
@@ -1440,12 +981,9 @@ PRODUCT_PACKAGES += \
     libtlpd_internal \
     libtlpd_logger \
     libtrustedapploader \
-    libtzdrmgenprov \
     libubifocus \
     libvideoml \
     libvideotxr \
-    libvideoutils \
-    libvppclient \
     libvppcommon \
     libvpphvx \
     libvpplibrary \
@@ -1491,30 +1029,17 @@ PRODUCT_PACKAGES += \
     libsvswdsp_skel \
     libdlbvolaidl \
     vendor.aac.hardware.richtap.vibrator-V1-ndk \
-    vendor.display.color@1.0 \
-    vendor.display.color@1.1 \
-    vendor.display.color@1.2 \
-    vendor.display.color@1.3 \
-    vendor.display.color@1.4 \
-    vendor.display.color@1.5 \
-    vendor.display.postproc@1.0 \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
     vendor.lenovo.hardware.vibrator_dual-V1-ndk \
     vendor.qti.ImsRtpService-V2-ndk \
     vendor.qti.ImsRtpService-aidl-Impl \
-    vendor.qti.MemHal-V1-ndk \
     vendor.qti.data.factoryservice-V2-ndk \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
-    vendor.qti.data.slm@1.0 \
     vendor.qti.diaghal-V1-ndk \
-    vendor.qti.diaghal@1.0 \
-    vendor.qti.esepowermanager@1.0 \
     vendor.qti.gnss-V8-ndk \
-    vendor.qti.hardware.ListenSoundModelAidl-V1-ndk \
     vendor.qti.hardware.ListenSoundModelAidl-V2-ndk \
     vendor.qti.hardware.alarm-V1-ndk \
-    vendor.qti.hardware.automotive.vehicle@1.0 \
     vendor.qti.hardware.bluetooth.btavsprovider-V1-ndk \
     vendor.qti.hardware.bluetooth.xpanprovider-V1-ndk \
     vendor.qti.hardware.bluetooth_sar-V1-ndk \
@@ -1522,80 +1047,31 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.c2pa-V1-ndk \
     vendor.qti.hardware.cacertaidlservice-V1-ndk \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
-    vendor.qti.hardware.capabilityconfigstore-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk \
-    vendor.qti.hardware.data.connection@1.0 \
-    vendor.qti.hardware.data.connection@1.1 \
     vendor.qti.hardware.data.connectionfactory-V1-ndk \
     vendor.qti.hardware.data.dataactivity-V1-ndk \
-    vendor.qti.hardware.data.dynamicdds@1.0 \
-    vendor.qti.hardware.data.dynamicdds@1.1 \
     vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk \
-    vendor.qti.hardware.data.flow@1.0 \
-    vendor.qti.hardware.data.flow@1.1 \
     vendor.qti.hardware.data.flowaidlservice-V1-ndk \
     vendor.qti.hardware.data.ka-V1-ndk \
-    vendor.qti.hardware.data.latency@1.0 \
-    vendor.qti.hardware.data.lce@1.0 \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
     vendor.qti.hardware.dsp-V1-ndk \
     vendor.qti.hardware.dsp@1.0 \
-    vendor.qti.hardware.embmsslaidl-V2-ndk \
-    vendor.qti.hardware.fingerprint@1.0 \
     vendor.qti.hardware.fm-V1-ndk \
     vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.hexlp-V1-ndk \
     vendor.qti.hardware.hexlp-V2-ndk \
-    vendor.qti.hardware.iop@1.0 \
-    vendor.qti.hardware.iop@2.0 \
     vendor.qti.hardware.minkipcbinder-V1-ndk \
     vendor.qti.hardware.perf2-V1-ndk \
     vendor.qti.hardware.power.powermodule-V1-ndk \
     vendor.qti.hardware.qasr-V3-ndk \
     vendor.qti.hardware.qconfig-V1-ndk \
-    vendor.qti.hardware.qdutils_disp@1.0 \
-    vendor.qti.hardware.qseecom-V1-ndk \
-    vendor.qti.hardware.qseecom@1.0 \
-    vendor.qti.hardware.qteeconnector@1.0 \
-    vendor.qti.hardware.radio.am@1.0 \
-    vendor.qti.hardware.radio.atcmdfwd@1.0 \
-    vendor.qti.hardware.radio.ims@1.0 \
-    vendor.qti.hardware.radio.ims@1.1 \
-    vendor.qti.hardware.radio.ims@1.2 \
-    vendor.qti.hardware.radio.ims@1.3 \
-    vendor.qti.hardware.radio.ims@1.4 \
-    vendor.qti.hardware.radio.ims@1.5 \
-    vendor.qti.hardware.radio.ims@1.6 \
-    vendor.qti.hardware.radio.ims@1.7 \
-    vendor.qti.hardware.radio.ims@1.8 \
-    vendor.qti.hardware.radio.lpa@1.0 \
-    vendor.qti.hardware.radio.lpa@1.1 \
-    vendor.qti.hardware.radio.lpa@1.2 \
-    vendor.qti.hardware.radio.qcrilhook@1.0 \
-    vendor.qti.hardware.radio.qtiradio@1.0 \
-    vendor.qti.hardware.radio.qtiradio@2.0 \
-    vendor.qti.hardware.radio.qtiradio@2.1 \
-    vendor.qti.hardware.radio.qtiradio@2.2 \
-    vendor.qti.hardware.radio.qtiradio@2.3 \
-    vendor.qti.hardware.radio.qtiradio@2.4 \
-    vendor.qti.hardware.radio.qtiradio@2.5 \
-    vendor.qti.hardware.radio.qtiradio@2.6 \
-    vendor.qti.hardware.radio.uim@1.0 \
-    vendor.qti.hardware.radio.uim@1.1 \
-    vendor.qti.hardware.radio.uim@1.2 \
-    vendor.qti.hardware.radio.uim_remote_client@1.0 \
-    vendor.qti.hardware.radio.uim_remote_client@1.1 \
-    vendor.qti.hardware.radio.uim_remote_client@1.2 \
-    vendor.qti.hardware.radio.uim_remote_server@1.0 \
     vendor.qti.hardware.secureprocessor.common-V1-ndk \
     vendor.qti.hardware.secureprocessor.common-helper \
     vendor.qti.hardware.secureprocessor.config-V1-ndk \
     vendor.qti.hardware.secureprocessor.device-V1-ndk \
-    vendor.qti.hardware.sensorscalibrate-V1-ndk \
-    vendor.qti.hardware.sigma_miracast_aidl-V1-ndk \
     vendor.qti.hardware.spu-V2-ndk \
     vendor.qti.hardware.trustedui-V1-ndk \
     vendor.qti.hardware.vibrator.impl-lenovo \
@@ -1603,27 +1079,14 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vibratorOL.impl-lenovo \
     vendor.qti.hardware.vibratorSel.impl-lenovo \
     vendor.qti.hardware.vpp-V1-ndk \
-    vendor.qti.hardware.vpp@1.1 \
-    vendor.qti.hardware.vpp@1.2 \
-    vendor.qti.hardware.vpp@1.3 \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
-    vendor.qti.hardware.wigig.netperftuner@1.0 \
-    vendor.qti.ims.callcapability@1.0 \
     vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
-    vendor.qti.ims.callinfo@1.0 \
     vendor.qti.ims.configaidlservice-V1-ndk \
     vendor.qti.ims.connectionaidlservice-V1-ndk \
     vendor.qti.ims.factoryaidlservice-V1-ndk \
-    vendor.qti.ims.rcsconfig@1.0 \
-    vendor.qti.ims.rcsconfig@1.1 \
-    vendor.qti.ims.rcsconfig@2.0 \
-    vendor.qti.ims.rcsconfig@2.1 \
     vendor.qti.ims.rcssipaidlservice-V1-ndk \
     vendor.qti.ims.rcsuceaidlservice-V1-ndk \
-    vendor.qti.latency@2.0 \
-    vendor.qti.latency@2.1 \
-    vendor.qti.latency@2.2 \
     vendor.qti.latencyaidlservice-V1-ndk \
     vendor.qti.memory.pasrmanager-V1-ndk \
     vendor.qti.qccsyshal_aidl-V1-ndk \
@@ -1639,7 +1102,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qesdsys-V4-ndk \
     vendor.qti.qspmhal-V1-ndk \
     vendor.qti.qspmhal-impl \
-    vendor.qti.qvirt-V2-ndk \
     vendor.qti.snapdragonServices-V2-ndk \
     vendor.qti.snapdragonServices.qape-V1-ndk \
     vendor.qti.syshealthmon-V1-ndk \
@@ -1678,11 +1140,9 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.wifidisplaysession_aidl-V2-ndk \
     com.google.android.widevine-13130248 \
     CACertService \
-    ConnectionSecurityService \
     PowerOffAlarm \
     WfdService \
     WfdCommon \
-    vendor.qti.hardware.cacertaidlservice-V1-java \
     Manifest_IListenSoundModel.xml \
     android.hardware.drm-service.xml \
     android.hardware.gatekeeper-service-qti.xml \
@@ -1715,7 +1175,6 @@ PRODUCT_PACKAGES += \
     vendor.dolby.media.c2-default-service-dax.xml \
     vendor.dolby.media.c2-service-vision.xml \
     vendor.lenovo.hardware.vibrator_dual-service.xml \
-    vendor.qti.MemHal.xml \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \
@@ -1725,16 +1184,13 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth.btavsprovider.xml \
     vendor.qti.hardware.bluetooth.xpanprovider.xml \
     vendor.qti.hardware.c2pa-aidl-service.xml \
-    vendor.qti.hardware.capabilityconfigstore-service.xml \
     vendor.qti.hardware.dsp-service.xml \
-    vendor.qti.hardware.embmssl.xml \
     vendor.qti.hardware.hexlp-service.xml \
     vendor.qti.hardware.minkipcbinder-service.xml \
     vendor.qti.hardware.perf2.xml \
     vendor.qti.hardware.power.powermodule.xml \
     vendor.qti.hardware.qconfig-service.xml \
     vendor.qti.hardware.secureprocessor.xml \
-    vendor.qti.hardware.sensorscalibrate.xml \
     vendor.qti.hardware.servicetrackeraidl-service.xml \
     vendor.qti.hardware.trustedui-aidl-service.xml \
     vendor.qti.hardware.vibrator.service-lenovo.xml \
@@ -1746,10 +1202,8 @@ PRODUCT_PACKAGES += \
     C2PAInternetService \
     coresight_reset_source_sink \
     dlsc \
-    dppdaemon \
     dspservice \
     edgnss-daemon \
-    embmsslServer \
     engine-service \
     feature_enabler_client \
     hdcp1prov \
@@ -1767,19 +1221,16 @@ PRODUCT_PACKAGES += \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.c2pa-aidl-service-qti \
-    vendor.qti.hardware.capabilityconfigstore-service \
     vendor.qti.hardware.display.color-service \
     vendor.qti.hardware.minkipcbinder@1.0-service \
     vendor.qti.hardware.perf2-hal-service \
     vendor.qti.hardware.secureprocessor \
-    vendor.qti.hardware.sensorscalibrate-service \
     vendor.qti.hardware.servicetrackeraidl-service \
     vendor.qti.hardware.spu-service \
     vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
     ipacm-diag \
-    ipp_key_gen \
     irsc_util \
     loc_launcher \
     mlid \
@@ -1793,12 +1244,8 @@ PRODUCT_PACKAGES += \
     qdcmss \
     qesdk-manager \
     qesdk-secmanager \
-    qguard \
     qmipriod \
     qms \
-    qrtr-cfg \
-    qrtr-lookup \
-    qrtr-ns \
     qsap_dcfd \
     qsap_mpamsvc \
     qsap_qapeservice \
@@ -1806,11 +1253,9 @@ PRODUCT_PACKAGES += \
     qt-service \
     qti \
     rmt_storage \
-    rpmbClient \
     slim_daemon \
     snapdragon_services \
     ssgqmigd \
-    ssgqmigd64 \
     ssr_diag \
     ssr_setup \
     subsystem_ramdump \
@@ -1821,7 +1266,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qspmhal-service \
     vendor.qti.syshealthmon-service \
     vppservice \
-    wdsdaemon \
     wfdvndservice \
     wifidisplayhalservice \
     xtra-daemon \
@@ -1845,7 +1289,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/seccomp_policy/imsvtdaemon.policy:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/seccomp_policy/imsvtdaemon.policy \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/sysconfig/qti_telephony_system_packages_config.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/sysconfig/qti_telephony_system_packages_config.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/audio/sku_alor/audio_effects_config_stub.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_alor/audio_effects_config_stub.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/cne/mwqem.conf:$(TARGET_COPY_OUT_VENDOR)/etc/cne/mwqem.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/cne/profileMwqem.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/profileMwqem.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/cne/wqeclient/ATT/ATT_profile1.xml:$(TARGET_COPY_OUT_VENDOR)/etc/cne/wqeclient/ATT/ATT_profile1.xml \
@@ -1887,7 +1330,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/default-permissions/vendor.qti.data.txpwradmin.xml:$(TARGET_COPY_OUT_VENDOR)/etc/default-permissions/vendor.qti.data.txpwradmin.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/dpm_vndr/vendor.dpm.conf:$(TARGET_COPY_OUT_VENDOR)/etc/dpm_vndr/vendor.dpm.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/cnd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/cnd.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/ims-dataservice-daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims-dataservice-daemon.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/ims_rtp_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ims_rtp_daemon.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/imsdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/imsdaemon.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dpmd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dpmd.rc \
@@ -1900,8 +1342,6 @@ PRODUCT_PACKAGES += \
     libTxPwrJni \
     libWlanServiceJni \
     libcneoplookup \
-    libcneqmiutils \
-    vendor.qti.data.mwqem@1.0 \
     vendor.qti.hardware.data.iwlandata-V3-ndk \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
@@ -1922,7 +1362,6 @@ PRODUCT_PACKAGES += \
     ImsRtpService-aidl.xml \
     datafactoryservice-saidl.xml \
     dpm-saidl.xml \
-    imsdcservice-saidl.xml \
     mwqem-saidl.xml \
     vendor.qti.ims.factoryaidlservice.xml \
     imsvtdaemon
