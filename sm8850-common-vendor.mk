@@ -954,7 +954,6 @@ PRODUCT_PACKAGES += \
     libqti-util \
     libqti-utils \
     libqtigefar \
-    libqtiidentitycredential \
     libqtivibratoreffect-lenovo \
     libqtivibratoreffectoffload-lenovo \
     librcc \
