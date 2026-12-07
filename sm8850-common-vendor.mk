@@ -177,7 +177,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/shsusrd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/shsusrd.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/snapdragon_services.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/snapdragon_services.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/tlpd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tlpd.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/trusteduilistener.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/trusteduilistener.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-default-service-dax.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dolby.media.c2-service-vision.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-service-vision.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc \
@@ -193,7 +192,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.perf2-hal-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.perf2-hal-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.secureprocessor.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.secureprocessor.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.servicetrackeraidl-service.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.hardware.trustedui-aidl-service-qti.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.hardware.trustedui-aidl-service-qti.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.media.c2@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2@1.0-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.media.c2audio@1.0-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.media.c2audio@1.0-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.rmt_storage.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.rmt_storage.rc \
@@ -653,10 +651,6 @@ PRODUCT_PACKAGES += \
     libQSEEComAPI \
     libQcelp13SwCodec \
     libQshQmiIDL \
-    libTUITAVMInterface \
-    libTrustedInputAIDL \
-    libTrustedInputUtils \
-    libTrustedUIAIDL \
     libaacvibrator \
     libadm \
     libadreno_app_profiles \
@@ -769,7 +763,6 @@ PRODUCT_PACKAGES += \
     libllvm-qcom \
     libllvm-qgl \
     liblmutils-ns \
-    libloadtrusteduiapp \
     libloc_api_v02 \
     libloc_api_wds \
     libloc_base_util \
@@ -1067,7 +1060,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.secureprocessor.config-V1-ndk \
     vendor.qti.hardware.secureprocessor.device-V1-ndk \
     vendor.qti.hardware.spu-V2-ndk \
-    vendor.qti.hardware.trustedui-V1-ndk \
     vendor.qti.hardware.vibrator.impl-lenovo \
     vendor.qti.hardware.vibratorCL.impl-lenovo \
     vendor.qti.hardware.vibratorOL.impl-lenovo \
@@ -1197,7 +1189,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qconfig-service.xml \
     vendor.qti.hardware.secureprocessor.xml \
     vendor.qti.hardware.servicetrackeraidl-service.xml \
-    vendor.qti.hardware.trustedui-aidl-service.xml \
     vendor.qti.hardware.vibrator.service-lenovo.xml \
     vendor.qti.hardware.vpp-service.xml \
     vendor.qti.hardware.wifidisplaysession-service.xml \
@@ -1231,7 +1222,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.secureprocessor \
     vendor.qti.hardware.servicetrackeraidl-service \
     vendor.qti.hardware.spu-service \
-    vendor.qti.hardware.trustedui-aidl-service-qti \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
     ipacm-diag \
@@ -1266,7 +1256,6 @@ PRODUCT_PACKAGES += \
     tftp_server \
     time_daemon \
     tlpd \
-    trusteduilistener \
     vendor.qti.qspmhal-service \
     vendor.qti.syshealthmon-service \
     vppservice \
