@@ -13657,32 +13657,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.c2pa-V1-ndk",
-    owner: "lenovo",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.c2pa-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "android.hardware.common-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.cacertaidlservice-V1-ndk",
     owner: "lenovo",
     strip: {
@@ -17116,15 +17090,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.qti.hardware.c2pa-aidl-service.xml",
-    owner: "lenovo",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.c2pa-aidl-service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "vendor.qti.hardware.capabilityconfigstore-service.xml",
     owner: "lenovo",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.capabilityconfigstore-service.xml",
@@ -17284,38 +17249,6 @@ prebuilt_etc_xml {
     filename_from_src: true,
     sub_dir: "vintf/manifest",
     system_ext_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "C2PAInternetService",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/C2PAInternetService",
-            ],
-            shared_libs: [
-                "libavservices_minijail",
-                "libjsoncpp",
-                "libminksocket_vendor",
-                "liblog",
-                "libqcbor",
-                "libcurl",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
 }
 
 sh_binary {
@@ -17924,43 +17857,6 @@ cc_prebuilt_binary {
                 "libavservices_minijail",
                 "vendor.qti.hardware.alarm-impl",
                 "vendor.qti.hardware.alarm-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.qti.hardware.c2pa-aidl-service-qti",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.qti.hardware.c2pa-aidl-service-qti",
-            ],
-            shared_libs: [
-                "libjsoncpp",
-                "libbase",
-                "libbinder_ndk",
-                "libcutils",
-                "libutils",
-                "libdmabufheap",
-                "liblog",
-                "libminksocket_vendor",
-                "libqcbor",
-                "libAVFVirtClientInterface",
-                "vendor.qti.hardware.c2pa-V1-ndk",
-                "vendor.qti.AvfQcvmManager-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
