@@ -681,7 +681,6 @@ PRODUCT_PACKAGES += \
     libadreno_app_profiles \
     libadreno_compiler_cl \
     libadreno_utils \
-    libadsp_default_listener \
     libadsprpc \
     libaidenoiser \
     libaidenoiserv2 \
@@ -713,7 +712,6 @@ PRODUCT_PACKAGES += \
     libcapiv2uvvendor \
     libcdfw \
     libcdfw_remote_api \
-    libcdsp_default_listener \
     libcdsprpc \
     libchilog \
     libclstc_algorithm_adapter \
