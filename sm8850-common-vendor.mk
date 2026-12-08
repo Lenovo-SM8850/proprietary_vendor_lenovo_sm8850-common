@@ -6,8 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/lenovo/sm8850-common
 
 PRODUCT_COPY_FILES += \
-    vendor/lenovo/sm8850-common/proprietary/odm/etc/aac_richtap_l.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap_l.config \
-    vendor/lenovo/sm8850-common/proprietary/odm/etc/aac_richtap_r.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap_r.config \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n02.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n05.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n05.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n06.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n06.bin \
@@ -682,7 +680,6 @@ PRODUCT_PACKAGES += \
     libQcelp13SwCodec \
     libQshQmiIDL \
     libVirtClientInterface \
-    libaacvibrator \
     libadm \
     libadreno_app_profiles \
     libadreno_compiler_cl \
@@ -943,8 +940,6 @@ PRODUCT_PACKAGES += \
     libqti-util \
     libqti-utils \
     libqtigefar \
-    libqtivibratoreffect-lenovo \
-    libqtivibratoreffectoffload-lenovo \
     librcc \
     librcmask \
     librpmb \
@@ -1060,7 +1055,6 @@ PRODUCT_PACKAGES += \
     libsvswdsp \
     libsvswdsp_skel \
     libdlbvolaidl \
-    vendor.aac.hardware.richtap.vibrator-V1-ndk \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
     vendor.qti.ImsRtpService-V2-ndk \
@@ -1104,10 +1098,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qseecom-V1-ndk \
     vendor.qti.hardware.sensorscalibrate-V1-ndk \
     vendor.qti.hardware.spu-V2-ndk \
-    vendor.qti.hardware.vibrator.impl-lenovo \
-    vendor.qti.hardware.vibratorCL.impl-lenovo \
-    vendor.qti.hardware.vibratorOL.impl-lenovo \
-    vendor.qti.hardware.vibratorSel.impl-lenovo \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
@@ -1235,7 +1225,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qconfig-service.xml \
     vendor.qti.hardware.sensorscalibrate.xml \
     vendor.qti.hardware.servicetrackeraidl-service.xml \
-    vendor.qti.hardware.vibrator.service-lenovo.xml \
     vendor.qti.hardware.vpp-service.xml \
     vendor.qti.hardware.wifidisplaysession-service.xml \
     vendor.qti.qccvndhal_aidl-service.xml \
