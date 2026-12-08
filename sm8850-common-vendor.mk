@@ -1291,7 +1291,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qspmhal-service \
     vendor.qti.syshealthmon-service \
     vppservice \
-    wfdvndservice \
     wifidisplayhalservice \
     xtra-daemon \
     loc_sys_service \
