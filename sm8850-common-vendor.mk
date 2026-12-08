@@ -81,6 +81,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/outconvfiltcoeffcq2x2.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq2x2.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/outconvfiltcoeffcq4x4.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffcq4x4.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/outconvfiltcoeffqpd4x4.bin:$(TARGET_COPY_OUT_ODM)/lib64/outconvfiltcoeffqpd4x4.bin \
+    vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/loc_sys_service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/loc_sys_service.rc \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/vendor.qti.qccsyshal_aidl-service.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/vendor.qti.qccsyshal_aidl-service.rc \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/init/wfdservice.rc:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/init/wfdservice.rc \
     vendor/lenovo/sm8850-common/proprietary/system_ext/etc/permissions/com.qti.qcc.vendor_qcc.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/com.qti.qcc.vendor_qcc.xml \
@@ -605,6 +606,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     libdolbyeffect \
     libdolbyui-system \
+    vendor.qti.gnss-V8-cpp \
     vendor.qti.hardware.perf2-V1-ndk-system \
     c2.dolby.client \
     c2.dolby.store \
@@ -1308,6 +1310,7 @@ PRODUCT_PACKAGES += \
     wfdvndservice \
     wifidisplayhalservice \
     xtra-daemon \
+    loc_sys_service \
     qccsyshal_aidl-service \
     wfdservice64
 
