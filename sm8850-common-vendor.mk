@@ -415,7 +415,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_320MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_320MHz_EVM.tflite \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_320MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_320MHz_MM.tflite \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wcn7750/WCNSS_qcom_cfg.ini \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/100_Haptic_Right_RTP.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/100_Haptic_Right_RTP.bin \
