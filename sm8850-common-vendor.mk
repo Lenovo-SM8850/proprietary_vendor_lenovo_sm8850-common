@@ -661,7 +661,6 @@ PRODUCT_PACKAGES += \
     libarcsoft_video_superportrait \
     libarmemlog \
     libaudiofeaturestats \
-    libaudioplatformconverter.qti \
     libaudioserviceexampleimpl \
     libbacklight-calib \
     libbatching \
