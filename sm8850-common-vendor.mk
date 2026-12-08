@@ -6,8 +6,6 @@ PRODUCT_SOONG_NAMESPACES += \
     vendor/lenovo/sm8850-common
 
 PRODUCT_COPY_FILES += \
-    vendor/lenovo/sm8850-common/proprietary/odm/etc/aac_richtap_l.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap_l.config \
-    vendor/lenovo/sm8850-common/proprietary/odm/etc/aac_richtap_r.config:$(TARGET_COPY_OUT_ODM)/etc/aac_richtap_r.config \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n02.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n05.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n05.bin \
     vendor/lenovo/sm8850-common/proprietary/odm/lib64/bm6a81v04s14n06.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n06.bin \
@@ -180,7 +178,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/tlpd.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/tlpd.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dolby.media.c2-default-service-dax.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-default-service-dax.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.dolby.media.c2-service-vision.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.dolby.media.c2-service-vision.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.lenovo.hardware.vibrator_dual-service.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qsap.qapeservice.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.qapeservice.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qsap.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qsap.sensors.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/vendor.qti.camera.provider-service_64.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/vendor.qti.camera.provider-service_64.rc \
@@ -652,7 +649,6 @@ PRODUCT_PACKAGES += \
     libQSEEComAPI \
     libQcelp13SwCodec \
     libQshQmiIDL \
-    libaacvibrator \
     libadm \
     libadreno_app_profiles \
     libadreno_compiler_cl \
@@ -904,8 +900,6 @@ PRODUCT_PACKAGES += \
     libqti-util \
     libqti-utils \
     libqtigefar \
-    libqtivibratoreffect-lenovo \
-    libqtivibratoreffectoffload-lenovo \
     librcc \
     librcmask \
     librpmb \
@@ -1017,10 +1011,8 @@ PRODUCT_PACKAGES += \
     libsvswdsp \
     libsvswdsp_skel \
     libdlbvolaidl \
-    vendor.aac.hardware.richtap.vibrator-V1-ndk \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
-    vendor.lenovo.hardware.vibrator_dual-V1-ndk \
     vendor.qti.ImsRtpService-V2-ndk \
     vendor.qti.ImsRtpService-aidl-Impl \
     vendor.qti.data.factoryservice-V2-ndk \
@@ -1057,10 +1049,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.qasr-V3-ndk \
     vendor.qti.hardware.qconfig-V1-ndk \
     vendor.qti.hardware.spu-V2-ndk \
-    vendor.qti.hardware.vibrator.impl-lenovo \
-    vendor.qti.hardware.vibratorCL.impl-lenovo \
-    vendor.qti.hardware.vibratorOL.impl-lenovo \
-    vendor.qti.hardware.vibratorSel.impl-lenovo \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
@@ -1169,7 +1157,6 @@ PRODUCT_PACKAGES += \
     snapdragon_services.xml \
     vendor.dolby.media.c2-default-service-dax.xml \
     vendor.dolby.media.c2-service-vision.xml \
-    vendor.lenovo.hardware.vibrator_dual-service.xml \
     vendor.qti.camera.aon-impl.xml \
     vendor.qti.camera.offlinecamera-impl.xml \
     vendor.qti.camera.provider.xml \
@@ -1185,7 +1172,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.power.powermodule.xml \
     vendor.qti.hardware.qconfig-service.xml \
     vendor.qti.hardware.servicetrackeraidl-service.xml \
-    vendor.qti.hardware.vibrator.service-lenovo.xml \
     vendor.qti.hardware.vpp-service.xml \
     vendor.qti.hardware.wifidisplaysession-service.xml \
     vendor.qti.qccvndhal_aidl-service.xml \
