@@ -1173,7 +1173,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.perf2-hal-service \
     loc_launcher \
     mlid \
-    nicmd \
     pd-mapper \
     pm-service \
     poweropt-service \

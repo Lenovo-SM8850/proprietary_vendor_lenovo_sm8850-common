@@ -16343,37 +16343,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "nicmd",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/nicmd",
-            ],
-            shared_libs: [
-                "libutils",
-                "libdsutils",
-                "libnicm",
-                "libnicm_internal",
-                "libnicm_utils",
-                "libnicm_recovery",
-                "libnicm_modemproxy",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "pd-mapper",
     owner: "lenovo",
     target: {
