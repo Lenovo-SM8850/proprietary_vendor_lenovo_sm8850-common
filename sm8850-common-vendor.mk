@@ -1187,7 +1187,6 @@ PRODUCT_PACKAGES += \
     vendor.dolby.media.c2-default-service-dax \
     vendor.dolby.media.c2-service-vision \
     vendor.qti.camera.provider-service_64 \
-    vendor.qti.hardware.alarm-service \
     vendor.qti.hardware.display.color-service \
     vendor.qti.hardware.minkipcbinder@1.0-service \
     vendor.qti.hardware.perf2-hal-service \
