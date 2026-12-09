@@ -854,7 +854,6 @@ PRODUCT_PACKAGES += \
     libqmi_encdec \
     libqmiservices \
     libqms \
-    libqrtr \
     libqrtrclient \
     libqseed3 \
     libqsh_ble_pb \
