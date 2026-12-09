@@ -1193,7 +1193,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.perf2-hal-service \
     vendor.qti.media.c2@1.0-service \
     vendor.qti.media.c2audio@1.0-service \
-    ipacm-diag \
     irsc_util \
     loc_launcher \
     mlid \
