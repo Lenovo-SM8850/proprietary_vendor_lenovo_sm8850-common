@@ -1224,7 +1224,6 @@ PRODUCT_PACKAGES += \
     tftp_server \
     time_daemon \
     tlpd \
-    vendor.qti.qspmhal-service \
     vendor.qti.syshealthmon-service \
     vppservice \
     wifidisplayhalservice \
