@@ -1201,7 +1201,6 @@ PRODUCT_PACKAGES += \
     pm-service \
     power_off_alarm \
     poweropt-service \
-    ppd \
     qdcmss \
     qesdk-manager \
     qesdk-secmanager \
