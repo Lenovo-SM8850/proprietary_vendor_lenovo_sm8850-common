@@ -1229,8 +1229,7 @@ PRODUCT_PACKAGES += \
     wifidisplayhalservice \
     xtra-daemon \
     loc_sys_service \
-    qccsyshal_aidl-service \
-    wfdservice64
+    qccsyshal_aidl-service
 
 PRODUCT_PACKAGES += \
     system_ext_priv-app_WfdService_lib_arm64_libwfdnative_so \
