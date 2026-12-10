@@ -684,6 +684,7 @@ PRODUCT_PACKAGES += \
     libdataitems \
     libdeccfg \
     libdev_bt \
+    libdev_speaker \
     libdiag \
     libdigital-dimming \
     libdisplayskuutils \
@@ -915,6 +916,7 @@ PRODUCT_PACKAGES += \
     libspukeymintprovision \
     libspukeymintutils \
     libstcMotoColor \
+    libstream_pcm \
     libsuidlookup \
     libsv \
     libsv_common \
