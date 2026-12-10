@@ -1195,7 +1195,6 @@ PRODUCT_PACKAGES += \
     slim_daemon \
     snapdragon_services \
     ssgqmigd \
-    ssr_setup \
     subsystem_ramdump \
     tftp_server \
     time_daemon \
