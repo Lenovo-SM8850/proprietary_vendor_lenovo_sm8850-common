@@ -1165,7 +1165,6 @@ PRODUCT_PACKAGES += \
     dvs-aidl-service \
     qconfigservice \
     vendor.dolby.dms.service \
-    vendor.dolby.media.c2-service-vision \
     vendor.qti.camera.provider-service_64 \
     vendor.qti.hardware.display.color-service \
     vendor.qti.hardware.minkipcbinder@1.0-service \
