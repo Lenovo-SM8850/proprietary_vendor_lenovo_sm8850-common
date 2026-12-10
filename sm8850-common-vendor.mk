@@ -1213,7 +1213,6 @@ PRODUCT_PACKAGES += \
     slim_daemon \
     snapdragon_services \
     ssgqmigd \
-    ssr_diag \
     ssr_setup \
     subsystem_ramdump \
     tftp_server \
