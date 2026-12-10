@@ -1180,7 +1180,6 @@ PRODUCT_PACKAGES += \
     pd-mapper \
     pm-proxy \
     pm-service \
-    power_off_alarm \
     poweropt-service \
     qdcmss \
     qesdk-manager \
