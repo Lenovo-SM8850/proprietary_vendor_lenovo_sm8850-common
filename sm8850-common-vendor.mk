@@ -1178,7 +1178,6 @@ PRODUCT_PACKAGES += \
     mlid \
     nicmd \
     pd-mapper \
-    pm-proxy \
     pm-service \
     poweropt-service \
     qdcmss \
