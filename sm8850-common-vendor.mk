@@ -603,7 +603,6 @@ PRODUCT_PACKAGES += \
     libaudiocorehal.qti \
     libspuqtigatekeeper \
     mbedtls_qti \
-    vendor.qti.hardware.alarm-impl \
     vendor.qti.hardware.bluetooth.btavsprovider-impl-qti \
     vendor.qti.hardware.bluetooth.finder-impl-qti \
     vendor.qti.hardware.bluetooth.xpanprovider-impl-qti \
