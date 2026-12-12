@@ -558,13 +558,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bttpi-impl \
     vendor.qti.hardware.fm-impl \
     vulkan.adreno \
-    lib-imscommon \
-    lib-imsdpl \
-    lib-imsqimf \
-    lib-imsservice \
-    lib-imsvtcore \
-    lib-imsxml \
-    lib-rtpcommon \
     libAVFVirtClientInterface \
     libAlacSwDec \
     libApeSwDec \
@@ -647,7 +640,6 @@ PRODUCT_PACKAGES += \
     libdrmtime \
     libdscaalgo \
     libdsd2pcm \
-    libdsi_netctrl \
     libdsutils \
     libengineplugin \
     libfaceid_ca_proxy.arcsoft \
@@ -720,11 +712,8 @@ PRODUCT_PACKAGES += \
     libmmosal_vendor \
     libmmrtpdecoder_vendor \
     libmmrtpencoder_vendor \
-    libmodem_device_ids \
     libmpbase \
     libnicm \
-    libnicm_dsi \
-    libnicm_interface \
     libnicm_internal \
     libnicm_modemproxy \
     libnicm_netlink \
@@ -744,7 +733,6 @@ PRODUCT_PACKAGES += \
     libos \
     libpal_net_if \
     libpdmapper \
-    libpdnotifier \
     libperf-thermalprovider \
     libperfconfig \
     libperfdb \
@@ -776,16 +764,8 @@ PRODUCT_PACKAGES += \
     libqcodec2_streaminteg_filter \
     libqcodec2_utils \
     libqcodec2_v4l2codec \
-    libqcrilNrFramework \
-    libqcrilNrLogger \
-    libqcrilNrQtiMutex \
-    libqcrildataaidl \
-    libqcrildatactl \
     libqdcm-algo \
     libqdcm-json-mode-parser \
-    libqdi \
-    libqdp \
-    libqdpr \
     libqesdk2_0 \
     libqesdk_manager \
     libqesdoem_query_sys \
@@ -820,7 +800,6 @@ PRODUCT_PACKAGES += \
     libqti-util \
     libqti-utils \
     libqtigefar \
-    librcc \
     librcmask \
     librpmb \
     libscveCommon \
@@ -933,8 +912,6 @@ PRODUCT_PACKAGES += \
     libdlbvolaidl \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
-    vendor.qti.ImsRtpService-V2-ndk \
-    vendor.qti.ImsRtpService-aidl-Impl \
     vendor.qti.data.factoryservice-V2-ndk \
     vendor.qti.data.mwqemaidlservice-V1-ndk \
     vendor.qti.diaghal-V1-ndk \
@@ -949,8 +926,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
     vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk \
-    vendor.qti.hardware.data.connectionfactory-V1-ndk \
-    vendor.qti.hardware.data.dataactivity-V1-ndk \
     vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk \
     vendor.qti.hardware.data.flowaidlservice-V1-ndk \
     vendor.qti.hardware.data.ka-V1-ndk \
@@ -970,12 +945,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
-    vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
-    vendor.qti.ims.configaidlservice-V1-ndk \
-    vendor.qti.ims.connectionaidlservice-V1-ndk \
-    vendor.qti.ims.factoryaidlservice-V1-ndk \
-    vendor.qti.ims.rcssipaidlservice-V1-ndk \
-    vendor.qti.ims.rcsuceaidlservice-V1-ndk \
     vendor.qti.latencyaidlservice-V1-ndk \
     vendor.qti.memory.pasrmanager-V1-ndk \
     vendor.qti.qccsyshal_aidl-V1-ndk \
@@ -1212,14 +1181,45 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk-system \
     com.qualcomm.qti.dpm.api@1.0 \
+    lib-imscommon \
+    lib-imsdpl \
+    lib-imsqimf \
+    lib-imsservice \
+    lib-imsvtcore \
+    lib-imsxml \
+    lib-rtpcommon \
     libCneAppJni \
     libTxPwrJni \
     libWlanServiceJni \
     libcneoplookup \
+    libdsi_netctrl \
+    libmodem_device_ids \
+    libnicm_dsi \
+    libnicm_interface \
+    libpdnotifier \
     libqcmaputils \
+    libqcrilNrFramework \
+    libqcrilNrLogger \
+    libqcrilNrQtiMutex \
+    libqcrildataaidl \
+    libqcrildatactl \
+    libqdi \
+    libqdp \
+    libqdpr \
+    librcc \
+    vendor.qti.ImsRtpService-V2-ndk \
+    vendor.qti.ImsRtpService-aidl-Impl \
+    vendor.qti.hardware.data.connectionfactory-V1-ndk \
+    vendor.qti.hardware.data.dataactivity-V1-ndk \
     vendor.qti.hardware.data.iwlandata-V3-ndk \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
+    vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
+    vendor.qti.ims.configaidlservice-V1-ndk \
+    vendor.qti.ims.connectionaidlservice-V1-ndk \
+    vendor.qti.ims.factoryaidlservice-V1-ndk \
+    vendor.qti.ims.rcssipaidlservice-V1-ndk \
+    vendor.qti.ims.rcsuceaidlservice-V1-ndk \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
