@@ -932,7 +932,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.hexlp-V2-ndk \
     vendor.qti.hardware.minkipcbinder-V1-ndk \
     vendor.qti.hardware.perf2-V1-ndk \
-    vendor.qti.hardware.power.powermodule-V1-ndk \
     vendor.qti.hardware.qasr-V3-ndk \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
