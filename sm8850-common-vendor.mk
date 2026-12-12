@@ -1154,7 +1154,6 @@ PRODUCT_PACKAGES += \
     feature_enabler_client \
     hdcp1prov \
     hdcp2p2prov \
-    android.hardware.gatekeeper-service-spu-qti \
     android.hardware.gnss-aidl-service-qti \
     android.hardware.security.keymint-service-spu-qti \
     android.hardware.security.secretkeeper-service-qti \
