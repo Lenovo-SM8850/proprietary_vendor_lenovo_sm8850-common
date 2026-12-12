@@ -736,7 +736,6 @@ PRODUCT_PACKAGES += \
     libperf-thermalprovider \
     libperfconfig \
     libperfdb \
-    libperfioctl \
     libperipheral_client \
     libpowercore \
     libproj_sot \
