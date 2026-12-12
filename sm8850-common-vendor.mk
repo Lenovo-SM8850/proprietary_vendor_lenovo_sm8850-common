@@ -849,7 +849,6 @@ PRODUCT_PACKAGES += \
     libtflite_fd \
     libthermalclient \
     libthreadutils \
-    libtime_genoff \
     libtinyxml2_1 \
     libtlpd \
     libtlpd_configmgr \
