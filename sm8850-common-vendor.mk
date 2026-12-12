@@ -271,15 +271,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_ccd_v6_0_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_ccd_v6_0_sensors.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_ccd_v6_0_walk.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_ccd_v6_0_walk.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_dae.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_dae.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_default_sensors.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_dynamic_sensors.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_fcal_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_fcal_mmc56x3x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_hdk_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_hdk_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_hdk_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_hdk_lsm6dsv_1.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_irq.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_irq.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_lps22df_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_lps22df_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_mtp_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_mtp_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_mtp_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_mtp_lsm6dsv_1.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_power_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_default_sensors.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_lsm6dsv_0.json \
@@ -287,47 +281,9 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_tmd3765_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_tmd3765_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qsh_ble_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qsh_ble_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_sht4x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_sht4x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_vertigo_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_vertigo_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_vertigo_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_vertigo_lsm6dsv_1.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_vertigo_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_vertigo_mmc56x3x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_bu52053nvx_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_bu52053nvx_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_ccd_base.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_base.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_amd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_amd.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_regs.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_regs.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_sensors.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_ccd_v6_0_walk.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_ccd_v6_0_walk.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_dae.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_dae.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_default_sensors.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_dynamic_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_dynamic_sensors.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_fcal_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_fcal_mmc56x3x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_hdk_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_hdk_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_hdk_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_hdk_lsm6dsv_1.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_irq.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_irq.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_lps22df_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_lps22df_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_lsm6dsv_1.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_mmc56x3x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_mtp_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_mtp_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_mtp_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_mtp_lsm6dsv_1.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_power_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_qrd_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_qrd_default_sensors.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_qrd_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_qrd_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_qrd_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_qrd_mmc56x3x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_qrd_tmd3765_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_qrd_tmd3765_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_sht4x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_sht4x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_sx932x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_sx932x_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_tmd3765_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_tmd3765_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_vertigo_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_vertigo_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_vertigo_lsm6dsv_1.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_vertigo_lsm6dsv_1.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/molokai_vertigo_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/molokai_vertigo_mmc56x3x_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_ble.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_ble.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_common.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_common.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_common_sm8845.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_common_sm8845.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx688_6.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx688_6.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_imx688_6_actuator.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_imx688_6_actuator.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_ov32c4c_4.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_ov32c4c_4.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_ov32c4c_4_sm8845.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_ov32c4c_4_sm8845.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_s5kjn5_3.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_s5kjn5_3.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_s5kjn5_3_actuator.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_s5kjn5_3_actuator.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/sns_amd.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/sns_amd.json \
