@@ -912,7 +912,6 @@ PRODUCT_PACKAGES += \
     libspl \
     libspukeymint \
     libspukeymintdeviceutils \
-    libspukeymintprovision \
     libspukeymintutils \
     libstcMotoColor \
     libstream_pcm \
