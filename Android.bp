@@ -14277,15 +14277,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.qti.hardware.dsp-service.xml",
-    owner: "lenovo",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.dsp-service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "vendor.qti.hardware.hexlp-service.xml",
     owner: "lenovo",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.hardware.hexlp-service.xml",
@@ -14405,37 +14396,6 @@ cc_prebuilt_binary {
                 "libdsutils",
                 "libdiag",
                 "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "dspservice",
-    owner: "lenovo",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/dspservice",
-            ],
-            shared_libs: [
-                "libhardware",
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libavservices_minijail",
-                "vendor.qti.hardware.dsp-V1-ndk",
-                "libbinder_ndk",
                 "libc++",
                 "libc",
                 "libm",
