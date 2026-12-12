@@ -740,7 +740,6 @@ PRODUCT_PACKAGES += \
     libperipheral_client \
     libpowercore \
     libproj_sot \
-    libq-perflog \
     libqasr \
     libqc2audio_base \
     libqc2audio_basecodec \
