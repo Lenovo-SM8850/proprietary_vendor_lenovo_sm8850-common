@@ -756,7 +756,6 @@ PRODUCT_PACKAGES += \
     libqcodec2_core \
     libqcodec2_cvpfilter \
     libqcodec2_filterbase \
-    libqcodec2_hooks \
     libqcodec2_imgtxrfilter \
     libqcodec2_platform \
     libqcodec2_streaminteg_filter \
