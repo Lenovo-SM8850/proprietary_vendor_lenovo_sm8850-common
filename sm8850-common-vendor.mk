@@ -608,7 +608,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bluetooth.xpanprovider-impl-qti \
     vendor.qti.hardware.bttpi-impl \
     vendor.qti.hardware.fm-impl \
-    vendor.qti.hardware.servicetrackeraidl-impl \
     vulkan.adreno \
     lib-imscommon \
     lib-imsdpl \
