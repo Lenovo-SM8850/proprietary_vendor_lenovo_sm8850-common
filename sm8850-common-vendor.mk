@@ -747,7 +747,6 @@ PRODUCT_PACKAGES += \
     libqc2audio_core \
     libqc2audio_hooks \
     libqc2audio_hwaudiocodec \
-    libqc2audio_platform \
     libqc2audio_swaudiocodec \
     libqc2audio_utils \
     libqcbor \
