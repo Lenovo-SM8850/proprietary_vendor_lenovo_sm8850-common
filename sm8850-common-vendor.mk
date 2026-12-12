@@ -1039,7 +1039,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccvndhal_aidl-V1-ndk \
     com.google.android.widevine-13130248 \
     CACertService \
-    PowerOffAlarm \
     QCC \
     WfdService \
     WfdCommon \
