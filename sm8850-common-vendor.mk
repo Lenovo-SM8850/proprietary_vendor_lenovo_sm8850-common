@@ -956,7 +956,6 @@ PRODUCT_PACKAGES += \
     vendor_lib_rfsa_adsp_libmctfengine_skel_so \
     vendor_lib_rfsa_adsp_libmlawbpostproc_dsp_skel_so \
     libmmparserextractor \
-    libSurfaceUtil_jni \
     libmmosal \
     libmmparser_lite \
     libmmrtpdecoder \
