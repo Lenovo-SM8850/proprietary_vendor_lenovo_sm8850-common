@@ -764,7 +764,6 @@ PRODUCT_PACKAGES += \
     libqesdoem_query_sys \
     libqisl \
     libqlmclient_dyn \
-    libqmi \
     libqmi_cci \
     libqmi_client_helper \
     libqmi_client_qmux \
@@ -925,7 +924,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
     vendor.qti.hardware.dsp@1.0 \
     vendor.qti.hardware.fm-V1-ndk \
-    vendor.qti.hardware.fm@1.0 \
     vendor.qti.hardware.hexlp-V1-ndk \
     vendor.qti.hardware.hexlp-V2-ndk \
     vendor.qti.hardware.minkipcbinder-V1-ndk \
@@ -1188,6 +1186,7 @@ PRODUCT_PACKAGES += \
     libqdi \
     libqdp \
     libqdpr \
+    libqmi \
     librcc \
     vendor.qti.ImsRtpService-V2-ndk \
     vendor.qti.ImsRtpService-aidl-Impl \
