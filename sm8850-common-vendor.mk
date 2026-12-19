@@ -919,7 +919,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk \
     vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk \
     vendor.qti.hardware.data.flowaidlservice-V1-ndk \
-    vendor.qti.hardware.data.ka-V1-ndk \
     vendor.qti.hardware.data.lceaidlservice-V1-ndk \
     vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
     vendor.qti.hardware.dsp@1.0 \
@@ -1221,6 +1220,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.data.connectionfactory-V1-ndk \
     vendor.qti.hardware.data.dataactivity-V1-ndk \
     vendor.qti.hardware.data.iwlandata-V3-ndk \
+    vendor.qti.hardware.data.ka-V1-ndk \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
     vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
