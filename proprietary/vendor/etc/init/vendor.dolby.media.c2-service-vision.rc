@@ -1,5 +1,6 @@
 service vendor.dolby.media.c2-service-vision /vendor/bin/hw/vendor.dolby.media.c2-service-vision
     class hal
+    onrestart restart dvs-aidl-service
     user mediacodec
     group camera mediadrm drmrpc
     capabilities SYS_NICE
