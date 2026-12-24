@@ -817,7 +817,6 @@ PRODUCT_PACKAGES += \
     libwfdsessionmodule \
     libwfdsourcesession_proprietary \
     libwfdsourcesm_proprietary \
-    libwfduibcinterface_vendor \
     libwfduibcsink_vendor \
     libwfduibcsinkinterface_vendor \
     libwfduibcsrc_vendor \
@@ -900,7 +899,6 @@ PRODUCT_PACKAGES += \
     libwfdrtsp \
     libwfdservice \
     libwfdsinksm \
-    libwfduibcinterface \
     libwfduibcsink \
     libwfduibcsinkinterface \
     libwfduibcsrc \
