@@ -773,7 +773,6 @@ PRODUCT_PACKAGES += \
     libsns_registry_skel \
     libsnsdiaglog \
     libsnsutils \
-    libsoc_helper \
     libspcom \
     libspl \
     libspukeymint \
