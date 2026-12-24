@@ -580,7 +580,6 @@ PRODUCT_PACKAGES += \
     libchilog \
     libclstc_algorithm_adapter \
     libclstc_gcp_adapter \
-    libcneapiclient \
     libcodec2_soft_ac4dec \
     libcodec2_soft_ddpdec \
     libcodec2_store_dolby \
@@ -849,8 +848,6 @@ PRODUCT_PACKAGES += \
     libdlbvolaidl \
     vendor.dolby.dms-V1-ndk \
     vendor.dolby.hardware.dms@2.0 \
-    vendor.qti.data.factoryservice-V2-ndk \
-    vendor.qti.data.mwqemaidlservice-V1-ndk \
     vendor.qti.diaghal-V1-ndk \
     vendor.qti.gnss-V8-ndk \
     vendor.qti.hardware.ListenSoundModelAidl-V2-ndk \
@@ -860,13 +857,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.bttpi-V3-ndk \
     vendor.qti.hardware.cacertaidlservice-V1-ndk \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
-    vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
-    vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
-    vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk \
-    vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk \
-    vendor.qti.hardware.data.flowaidlservice-V1-ndk \
-    vendor.qti.hardware.data.lceaidlservice-V1-ndk \
-    vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
     vendor.qti.hardware.dsp@1.0 \
     vendor.qti.hardware.fm-V1-ndk \
     vendor.qti.hardware.hexlp-V1-ndk \
@@ -876,7 +866,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.hardware.vpp-V1-ndk \
     vendor.qti.hardware.wifidisplaysession_aidl-V1-ndk \
     vendor.qti.hardware.wifidisplaysessionl@1.0-halimpl \
-    vendor.qti.latencyaidlservice-V1-ndk \
     vendor.qti.memory.pasrmanager-V1-ndk \
     vendor.qti.qccsyshal_aidl-V1-ndk \
     vendor.qti.qccvndhal_aidl-V2-ndk \
@@ -1129,6 +1118,7 @@ PRODUCT_PACKAGES += \
     libCneAppJni \
     libTxPwrJni \
     libWlanServiceJni \
+    libcneapiclient \
     libcneoplookup \
     libconfigdb \
     libdsi_netctrl \
@@ -1163,10 +1153,19 @@ PRODUCT_PACKAGES += \
     libtlpd_logger \
     vendor.qti.ImsRtpService-V2-ndk \
     vendor.qti.ImsRtpService-aidl-Impl \
+    vendor.qti.data.factoryservice-V2-ndk \
+    vendor.qti.data.mwqemaidlservice-V1-ndk \
+    vendor.qti.hardware.data.cneaidlservice.internal.api-V1-ndk \
+    vendor.qti.hardware.data.cneaidlservice.internal.constants-V1-ndk \
+    vendor.qti.hardware.data.cneaidlservice.internal.server-V2-ndk \
     vendor.qti.hardware.data.connectionfactory-V1-ndk \
     vendor.qti.hardware.data.dataactivity-V1-ndk \
+    vendor.qti.hardware.data.dynamicddsaidlservice-V1-ndk \
+    vendor.qti.hardware.data.flowaidlservice-V1-ndk \
     vendor.qti.hardware.data.iwlandata-V3-ndk \
     vendor.qti.hardware.data.ka-V1-ndk \
+    vendor.qti.hardware.data.lceaidlservice-V1-ndk \
+    vendor.qti.hardware.data.qmiaidlservice-V1-ndk \
     vendor.qti.hardware.dpmaidlservice-V1-ndk \
     vendor.qti.hardware.mwqemadapteraidlservice-V1-ndk \
     vendor.qti.ims.callcapabilityaidlservice-V1-ndk \
@@ -1175,6 +1174,7 @@ PRODUCT_PACKAGES += \
     vendor.qti.ims.factoryaidlservice-V1-ndk \
     vendor.qti.ims.rcssipaidlservice-V1-ndk \
     vendor.qti.ims.rcsuceaidlservice-V1-ndk \
+    vendor.qti.latencyaidlservice-V1-ndk \
     lib-imsvideocodec \
     lib-imsvt \
     lib-imsvtextutils \
