@@ -614,7 +614,6 @@ PRODUCT_PACKAGES += \
     libgamepoweroptfeature \
     libgeofencing \
     libgnss \
-    libgnsspps \
     libgps.utils \
     libgpt \
     libgpudataproducer \
