@@ -240,9 +240,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/qspa/nsp_disabled.rc:$(TARGET_COPY_OUT_VENDOR)/etc/qspa/nsp_disabled.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sap.conf:$(TARGET_COPY_OUT_VENDOR)/etc/sap.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/codec2.vendor.ext-arm64.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/codec2.vendor.ext-arm64.policy \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/gnss@2.0-base.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/gnss@2.0-base.policy \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/gnss@2.0-edgnss-daemon.policy \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/gnss@2.0-xtwifi-client.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qesdk.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qesdk.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qesdksec.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qesdksec.policy \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/seccomp_policy/qms.policy:$(TARGET_COPY_OUT_VENDOR)/etc/seccomp_policy/qms.policy \
@@ -602,7 +599,6 @@ PRODUCT_PACKAGES += \
     libcapiv2udk7vendor \
     libcapiv2uvvendor \
     libcdfw \
-    libcdfw_remote_api \
     libcdsprpc \
     libchilog \
     libclstc_algorithm_adapter \
@@ -636,7 +632,6 @@ PRODUCT_PACKAGES += \
     libdscaalgo \
     libdsd2pcm \
     libdsutils \
-    libengineplugin \
     libfaceid_ca_proxy.arcsoft \
     libfastcvdsp_stub \
     libfastcvopt \
@@ -811,7 +806,6 @@ PRODUCT_PACKAGES += \
     libsfeShiftExtrapolation \
     libshsc \
     libskewknob \
-    libslimclient \
     libsnapdragoncolor-manager \
     libsnapdragoncolor-qdcm \
     libsns_direct_channel_stub \
@@ -1036,8 +1030,6 @@ PRODUCT_PACKAGES += \
     vendor.qti.qccsyshal_aidl-service.xml \
     coresight_reset_source_sink \
     dlsc \
-    edgnss-daemon \
-    engine-service \
     feature_enabler_client \
     hdcp1prov \
     hdcp2p2prov \
@@ -1066,7 +1058,6 @@ PRODUCT_PACKAGES += \
     qsap_sensors \
     qt-service \
     rmt_storage \
-    slim_daemon \
     snapdragon_services \
     ssgqmigd \
     subsystem_ramdump \
