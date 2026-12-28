@@ -95,3 +95,4 @@ flock: 1
 setgid: 1
 setuid: 1
 dup3: 1
+execveat: 1
