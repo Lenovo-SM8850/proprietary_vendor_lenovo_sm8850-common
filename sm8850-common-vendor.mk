@@ -559,7 +559,6 @@ PRODUCT_PACKAGES += \
     libdapparamstorage \
     libdataitems \
     libdeccfg \
-    libdev_bt \
     libdev_speaker \
     libdiag \
     libdigital-dimming \
@@ -729,10 +728,6 @@ PRODUCT_PACKAGES += \
     libsensinghubapi \
     libsensinghubsession \
     libsession_ar \
-    libsession_compress \
-    libsession_pcm \
-    libsession_pcm_config \
-    libsession_voice \
     libsfeShiftExtrapolation \
     libshsc \
     libskewknob \
