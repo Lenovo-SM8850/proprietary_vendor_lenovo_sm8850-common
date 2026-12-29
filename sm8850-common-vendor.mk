@@ -237,9 +237,7 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_power_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_power_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_default_sensors.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_default_sensors.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_lsm6dsv_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_lsm6dsv_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_mmc56x3x_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrd_tmd3765_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrd_tmd3765_0.json \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qrdv2_mmc56x3x_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/kaanapali_qsh_ble_0.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/kaanapali_qsh_ble_0.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_ble.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_ble.json \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/sensors/config/qsh_camera_common.json:$(TARGET_COPY_OUT_VENDOR)/etc/sensors/config/qsh_camera_common.json \
