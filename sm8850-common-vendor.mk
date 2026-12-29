@@ -136,7 +136,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.spdaemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.spdaemon.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.time_daemon.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.time_daemon.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.vendor.sensors.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.sensors.rc \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init.vendor.wlan.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init.vendor.wlan.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/init_thermal-engine-v2.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/init_thermal-engine-v2.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/ipacm-diag.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/ipacm-diag.rc \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/init/loc-launcher.rc:$(TARGET_COPY_OUT_VENDOR)/etc/init/loc-launcher.rc \
@@ -274,24 +273,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/thermal-engine_gpu_5.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_gpu_5.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/thermal-engine_sensor_0.conf:$(TARGET_COPY_OUT_VENDOR)/etc/thermal-engine_sensor_0.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wfdconfig.xml:$(TARGET_COPY_OUT_VENDOR)/etc/wfdconfig.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/AE_0_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/AE_0_model.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/AE_1_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/AE_1_model.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/AE_2_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/AE_2_model.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/AE_3_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/AE_3_model.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/AE_8_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/AE_8_model.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/AE_9_model.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/AE_9_model.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_2G_20MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_2G_20MHz_EVM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_2G_20MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_2G_20MHz_MM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_5G_160MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_5G_160MHz_EVM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_5G_160MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_5G_160MHz_MM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_5G_20MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_5G_20MHz_EVM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_5G_20MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_5G_20MHz_MM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_160MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_160MHz_EVM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_160MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_160MHz_MM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_20MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_20MHz_EVM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_20MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_20MHz_MM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_320MHz_EVM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_320MHz_EVM.tflite \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/CNN_6G_320MHz_MM.tflite:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/CNN_6G_320MHz_MM.tflite \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/p2p_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/p2p_supplicant_overlay.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/wifi/wpa_supplicant_overlay.conf:$(TARGET_COPY_OUT_VENDOR)/etc/wifi/wpa_supplicant_overlay.conf \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/xtwifi.conf:$(TARGET_COPY_OUT_VENDOR)/etc/xtwifi.conf \
@@ -780,7 +761,6 @@ PRODUCT_PACKAGES += \
     libsys_info_cache \
     libsysmon_cdsp_skel \
     libtaautoload \
-    libtensorflowlite_c_qcom \
     libtestutils \
     libtflite_fd \
     libthermalclient \
