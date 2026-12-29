@@ -458,7 +458,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     libdolbyeffect \
-    libdolbyui-system \
     vendor.qti.gnss-V8-cpp \
     vendor.qti.hardware.perf2-V1-ndk-system \
     c2.dolby.client \
@@ -573,7 +572,6 @@ PRODUCT_PACKAGES += \
     libdolbyeglcore \
     libdolbyottcameracontrol \
     libdolbyproxyandroid \
-    libdolbyui \
     libdrmfs \
     libdrmtime \
     libdscaalgo \
