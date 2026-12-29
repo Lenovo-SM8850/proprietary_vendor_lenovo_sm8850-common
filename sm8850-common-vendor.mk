@@ -201,7 +201,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/avcsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/avcsysnodesconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/commonresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonresourceconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/commonsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/commonsysnodesconfigs.xml \
-    vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/pinnerconfigstore.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/pinnerconfigstore.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/qapegameconfig.txt:$(TARGET_COPY_OUT_VENDOR)/etc/perf/qapegameconfig.txt \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/targetresourceconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetresourceconfigs.xml \
     vendor/lenovo/sm8850-common/proprietary/vendor/etc/perf/targetsysnodesconfigs.xml:$(TARGET_COPY_OUT_VENDOR)/etc/perf/targetsysnodesconfigs.xml \
@@ -425,7 +424,6 @@ PRODUCT_COPY_FILES += \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/6_on.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/6_on.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/7_aduio.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/7_aduio.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/8_strobe.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/8_strobe.bin \
-    vendor/lenovo/sm8850-common/proprietary/vendor/firmware/CAMERA_ICP_170.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/CAMERA_ICP_170.elf \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/Ding_RTP_23.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/Ding_RTP_23.bin \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/arcface_ta.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/arcface_ta.b02 \
     vendor/lenovo/sm8850-common/proprietary/vendor/firmware/aw22xxx_cfg_led_off.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/aw22xxx_cfg_led_off.bin \
@@ -670,7 +668,6 @@ PRODUCT_PACKAGES += \
     libmpbase \
     libnspextensioncopyservice \
     libnspextensiongenericqnnservice \
-    libnspextensionsuperresolutionservice \
     libnspframework \
     libois_channel_stub \
     liboischannel \
